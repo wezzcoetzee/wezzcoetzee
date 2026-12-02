@@ -11,6 +11,8 @@ Wesley Coetzee is a hands-on engineering leader with expertise in full-stack dev
 
 ## Projects
 
+- [Pinch](https://github.com/wezzcoetzee/pinch): Capture, mark up and pin screenshots
+- [Stats](https://github.com/wezzcoetzee/stats): Tiny CPU and memory monitor for the menu bar
 - [Hoarder](https://github.com/wezzcoetzee/hoarder): Reclaim the disk space agents leave behind
 - [Metronome](https://github.com/wezzcoetzee/metronome): Keyboard-friendly metronome for macOS
 - [Jarvis](https://github.com/wezzcoetzee/jarvis): macOS Dock with a Claude Code capture box

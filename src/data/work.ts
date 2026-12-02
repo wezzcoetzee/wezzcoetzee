@@ -9,6 +9,18 @@ export type WorkItem = {
 
 export const WORK = newestFirst<WorkItem>([
   {
+    title: 'Pinch',
+    role: 'Capture, mark up and pin screenshots',
+    date: '2026-12',
+    url: 'https://github.com/wezzcoetzee/pinch',
+  },
+  {
+    title: 'Stats',
+    role: 'Tiny CPU and memory monitor for the menu bar',
+    date: '2026-12',
+    url: 'https://github.com/wezzcoetzee/stats',
+  },
+  {
     title: 'Hoarder',
     role: 'Reclaim the disk space agents leave behind',
     date: '2026-11',
