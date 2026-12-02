@@ -217,6 +217,30 @@ A web-based CV solution that can be hosted online and prints to a clean, profess
 
 ---
 
+### Pinch
+
+**URL:** https://github.com/wezzcoetzee/pinch  
+**Tagline:** Capture, mark up and pin screenshots  
+**Role:** Creator  
+**Technologies:** Swift, AppKit, Vision, macOS  
+**Date:** 2026-12
+
+A lightweight macOS menu bar app for capturing the screen, marking it up and pinning pictures, text and colours above your windows. Mark up with boxes, arrows, numbered steps, mosaic and text, copy the text out of any capture with Apple's Vision framework, and rebind every shortcut in a TOML file. Plain AppKit with no dependencies, and nothing animates while idle.
+
+---
+
+### Stats
+
+**URL:** https://github.com/wezzcoetzee/stats  
+**Tagline:** Tiny CPU and memory monitor for the menu bar  
+**Role:** Creator  
+**Technologies:** Swift, AppKit, macOS  
+**Date:** 2026-12
+
+A tiny macOS menu bar monitor showing CPU and memory at a glance. Click it for two minutes of history, a bar per core, temperature and frequency, memory pressure split the way Activity Monitor does, and the busiest processes, which you can quit from the list. Uses 17 MB and 0.4% of one core.
+
+---
+
 ### Hoarder
 
 **URL:** https://github.com/wezzcoetzee/hoarder  
