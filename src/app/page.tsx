@@ -1,7 +1,6 @@
 import { SiteHeader } from '@/components/SiteHeader';
 import { WorkList } from '@/components/WorkList';
 import { MediaList } from '@/components/MediaList';
-import { ActivityGraph } from '@/components/ActivityGraph';
 import { SocialLinks } from '@/components/SocialLinks';
 import { WORK } from '@/data';
 
@@ -76,12 +75,9 @@ export default function Home() {
 
           <div className="divider fade-in my-10 [animation-delay:160ms] md:my-12" />
 
-          <div className="fade-in space-y-12 [animation-delay:160ms]">
-            <div className="grid grid-cols-1 items-start gap-x-10 gap-y-12 md:grid-cols-2">
-              <WorkList />
-              <MediaList />
-            </div>
-            <ActivityGraph />
+          <div className="fade-in grid grid-cols-1 items-start gap-x-10 gap-y-12 [animation-delay:160ms] md:grid-cols-2">
+            <WorkList />
+            <MediaList />
           </div>
         </main>
 

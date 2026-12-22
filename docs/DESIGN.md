@@ -199,7 +199,7 @@ Meta type in Graphite, no background, no border, no padding: `+ 3 more` / `− S
 
 ### Footer Links (Navigation)
 
-A wrapping row of plain words (Email, GitHub, X, LinkedIn, CV), 24px apart, Graphite. Hover brightens to Chalk while a 1px underline grows left to right from the baseline over 300ms ease-out. Labelled `Elsewhere`.
+The footer follows the work and media lists directly after a divider. A wrapping row of plain words (Email, GitHub, X, LinkedIn, CV), 24px apart, Graphite. Hover brightens to Chalk while a 1px underline grows left to right from the baseline over 300ms ease-out. Labelled `Elsewhere`.
 
 ### Header
 

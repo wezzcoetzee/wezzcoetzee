@@ -11,7 +11,6 @@ RootLayout (layout.tsx)
     │   └── DatedRow
     ├── MediaList
     │   └── DatedRow
-    ├── ActivityGraph
     └── SocialLinks (footer)
 ```
 
