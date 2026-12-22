@@ -1,13 +1,11 @@
 import { SiteHeader } from '@/components/SiteHeader';
 import { WorkList } from '@/components/WorkList';
 import { MediaList } from '@/components/MediaList';
-import { ActivityGraph } from '@/components/ActivityGraph';
 import { SocialLinks } from '@/components/SocialLinks';
 import { WORK } from '@/data';
+import { HEADLINE, SITE_DESCRIPTION } from '@/data/intro';
 
 const SITE_URL = 'https://wezzcoetzee.com';
-const PERSON_DESCRIPTION =
-  'Engineer shipping agent tooling in the open: MCP servers, trading CLIs, browser and macOS helpers. Tech Lead at Idexx, based in Auckland.';
 
 export default function Home() {
   const personData = {
@@ -15,7 +13,7 @@ export default function Home() {
     '@type': 'Person',
     name: 'Wesley Coetzee',
     jobTitle: ['Tech Lead', 'Principal Software Engineer'],
-    description: PERSON_DESCRIPTION,
+    description: SITE_DESCRIPTION,
     url: SITE_URL,
     image: `${SITE_URL}/avatar.jpg`,
     address: {
@@ -36,7 +34,7 @@ export default function Home() {
       'Distributed Systems',
       'Event-Driven Architecture',
       'Technical Leadership',
-      'Crypto Infrastructure',
+      'Blockchain Infrastructure',
       'Smart Contract Security',
       'Blockchain Development',
       'Full Stack Development',
@@ -68,20 +66,21 @@ export default function Home() {
 
         <main id="main-content">
           <div className="fade-in mt-10 [animation-delay:80ms] md:mt-14">
-            <h1>Building AI agents and the tools they run on</h1>
+            <h1>{HEADLINE}</h1>
             <p className="mt-4 text-lg text-muted-foreground">
-              Tech Lead at Idexx. Distributed systems and crypto infrastructure before that.
+              I’m a tech lead at Idexx with a background in distributed systems and blockchain
+              infrastructure.
+            </p>
+            <p className="mt-3 text-lg text-muted-foreground">
+              I have a habit of turning minor inconveniences into side projects.
             </p>
           </div>
 
           <div className="divider fade-in my-10 [animation-delay:160ms] md:my-12" />
 
-          <div className="fade-in space-y-12 [animation-delay:160ms]">
-            <div className="grid grid-cols-1 items-start gap-x-10 gap-y-12 md:grid-cols-2">
-              <WorkList />
-              <MediaList />
-            </div>
-            <ActivityGraph />
+          <div className="fade-in grid grid-cols-1 items-start gap-x-10 gap-y-12 [animation-delay:160ms] md:grid-cols-2">
+            <WorkList />
+            <MediaList />
           </div>
         </main>
 

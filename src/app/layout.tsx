@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { Geist_Mono } from 'next/font/google';
+import { HEADLINE, SITE_DESCRIPTION } from '@/data/intro';
 import './globals.css';
 import Script from 'next/script';
 
@@ -9,9 +10,7 @@ const geistMono = Geist_Mono({
   weight: ['400', '500', '700'],
 });
 
-const SITE_TITLE = 'Wesley Coetzee, building AI agents and the tools they run on';
-const SITE_DESCRIPTION =
-  'Engineer shipping agent tooling in the open: MCP servers, trading CLIs, browser and macOS helpers. Tech Lead at Idexx, based in Auckland.';
+const SITE_TITLE = `Wesley Coetzee | ${HEADLINE}`;
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://wezzcoetzee.com'),

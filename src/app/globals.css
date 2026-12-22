@@ -87,17 +87,6 @@ html[data-theme='light'] {
     animation: riseIn 0.5s ease-out both;
   }
 
-  /* ghchart hardcodes empty cells to #eeeeee and ramps light-to-dark for a light
-     page. Inverting fixes both at once: empties land on #111111, and the ramp
-     flips to dark-to-light so busier days read brighter against the black. */
-  .gh-chart {
-    filter: invert(1);
-  }
-
-  html[data-theme='light'] .gh-chart {
-    filter: none;
-  }
-
   @keyframes iconSwap {
     from {
       opacity: 0;

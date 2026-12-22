@@ -30,7 +30,6 @@ src/
 │   ├── ThemeToggle.tsx     # Client: dark/light switch
 │   ├── WorkList.tsx        # Client: project list with "show more"
 │   ├── MediaList.tsx       # Articles and talks
-│   ├── ActivityGraph.tsx   # GitHub contribution chart (ghchart.rshah.org)
 │   ├── SocialLinks.tsx     # Footer links
 │   └── SectionHeading.tsx  # "# HEADING" section label
 └── data/
