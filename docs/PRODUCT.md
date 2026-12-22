@@ -10,7 +10,7 @@ Recruiters, founders/collaborators, and technical peers, visiting in roughly equ
 
 ## Product Purpose
 
-The personal site of Wesley Coetzee, an engineer building AI agents and the tools around them, grounded in years of distributed systems and crypto infrastructure work (currently Tech Lead at Idexx). Its job is to show what he is building right now and make it worth coming back to. Success is a follow: a visitor subscribes on X or GitHub because the stream of shipped experiments looks like it will keep being interesting. Inbound role or project messages are a welcome second-order effect.
+The personal site of Wesley Coetzee, an engineer building software with AI agents, grounded in years of distributed systems and blockchain infrastructure work (currently Tech Lead at Idexx). Its job is to show what he is building right now and make it worth coming back to. Success is a follow: a visitor subscribes on X or GitHub because the stream of shipped experiments looks like it will keep being interesting. Inbound role or project messages are a welcome second-order effect.
 
 ## Brand Personality
 

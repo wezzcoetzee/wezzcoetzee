@@ -1,6 +1,6 @@
 ---
 name: Wesley Coetzee
-description: Personal site of an engineer building AI agents, set entirely in one monospace family on true black.
+description: Personal site of an engineer building software with AI agents, set entirely in one monospace family on true black.
 colors:
   background: '#000000'
   foreground: '#ededed'
@@ -158,7 +158,7 @@ A monochrome ink-on-black palette with one cool blue for interaction and one gre
 ### Hierarchy
 
 - **Display** (700, `clamp(2rem, 4vw + 0.5rem, 3.25rem)`, 1.15, -0.02em): the single h1. One per page.
-- **Title** (400, 1.125rem, 1.75): the one-line subtitle under the h1, in Graphite.
+- **Title** (400, 1.125rem, 1.75): the two introductory paragraphs under the h1, in Graphite.
 - **Body** (400, 1rem, 1.5): list titles, footer links, the name in the header (at 500).
 - **Meta** (400, 0.875rem, tabular figures): years, roles (italic), sources, the expand button.
 - **Label** (400, 0.75rem, 0.1em tracking, uppercase): section headings (`# WORK`) and the location label. Short words only.

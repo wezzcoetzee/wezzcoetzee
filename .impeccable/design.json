@@ -122,7 +122,7 @@
       },
       "title": {
         "displayName": "Title",
-        "purpose": "One-line subtitle under the h1."
+        "purpose": "Two introductory paragraphs under the h1."
       },
       "body": {
         "displayName": "Body",

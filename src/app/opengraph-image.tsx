@@ -1,8 +1,7 @@
 import { ImageResponse } from 'next/og';
+import { HEADLINE } from '@/data/intro';
 
 export const dynamic = 'force-static';
-
-const HEADLINE = 'Building AI agents and the tools they run on';
 
 export const alt = `Wesley Coetzee: ${HEADLINE}`;
 export const size = { width: 1200, height: 630 };
