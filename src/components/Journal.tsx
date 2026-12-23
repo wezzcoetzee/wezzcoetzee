@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import { JOURNAL } from '@/data';
 import { GOTO } from '@/data/talks';
 import { type Entry, repository } from '@/data/journal';
@@ -10,24 +9,38 @@ import { Screenshot } from './Screenshot';
 const years = [...new Set(JOURNAL.map((entry) => entry.date.slice(0, 4)))];
 const categories = ['All', 'Projects', 'Work', 'Talks', 'Writing'] as const;
 
-function Feature() {
-  const image = GOTO.image;
+function Highlights() {
+  const recent = JOURNAL.filter((entry) => entry.category === 'Projects' && entry.summary).slice(
+    0,
+    4
+  );
+  const year = recent[0]?.date.slice(0, 4);
   const watch = GOTO.links[0];
   return (
-    <article className="feature">
-      <a className="cover" href={watch.url}>
-        <Image {...image} alt={image.alt} loading="eager" fetchPriority="high" />
-      </a>
-      <p className="eyebrow">GOTO Amsterdam · 2024</p>
-      <h2>{GOTO.title}</h2>
-      <p>
-        How do you steer energy assets in real time? Sebastian Du Rand and I share how the
-        architecture evolved.
-      </p>
-      <a className="watch" href={watch.url}>
-        {watch.label} ↗
-      </a>
-    </article>
+    <>
+      {recent.length > 0 && (
+        <section className="recent" aria-labelledby="recent">
+          <h2 id="recent">
+            Recent projects{' '}
+            {recent.every((entry) => entry.date.slice(0, 4) === year) && <span>{year}</span>}
+          </h2>
+          {recent.map((entry) => (
+            <Note key={entry.title} entry={entry} />
+          ))}
+        </section>
+      )}
+      <article className="feature" id="talk">
+        <p className="eyebrow">GOTO Amsterdam · 2024</p>
+        <h2>{GOTO.title}</h2>
+        <p>
+          How do you keep a power plant running when parts of the system fail? Sebastian Du Rand and
+          I walk through the architecture we built.
+        </p>
+        <a className="watch" href={watch.url}>
+          {watch.label} ↗
+        </a>
+      </article>
+    </>
   );
 }
 
@@ -43,6 +56,7 @@ function Note({ entry }: { entry: Entry }) {
         <span>
           {entry.archived && <small>Archived </small>}
           {entry.title}
+          {entry.summary && <span className="description">{entry.summary}</span>}
         </span>
       </summary>
       <div className="note">
@@ -76,30 +90,33 @@ function Note({ entry }: { entry: Entry }) {
 export function Journal() {
   return (
     <div className="journal">
-      <fieldset>
-        <legend className="sr-only">Filter the journal</legend>
-        {categories.map((category) => (
-          <label key={category}>
-            <input
-              className="sr-only"
-              name="category"
-              type="radio"
-              value={category}
-              defaultChecked={category === 'All'}
-            />
-            {category}
-          </label>
-        ))}
-      </fieldset>
-      <Feature />
-      {years.map((year) => (
-        <section key={year} aria-labelledby={'year-' + year}>
-          <h2 id={'year-' + year}>{year}</h2>
-          {JOURNAL.filter((entry) => entry.date.startsWith(year)).map((entry) => (
-            <Note key={entry.title} entry={entry} />
+      <Highlights />
+      <details className="archive">
+        <summary>Full journal</summary>
+        <fieldset>
+          <legend className="sr-only">Filter the journal</legend>
+          {categories.map((category) => (
+            <label key={category}>
+              <input
+                className="sr-only"
+                name="category"
+                type="radio"
+                value={category}
+                defaultChecked={category === 'All'}
+              />
+              {category}
+            </label>
           ))}
-        </section>
-      ))}
+        </fieldset>
+        {years.map((year) => (
+          <section key={year} aria-labelledby={'year-' + year}>
+            <h2 id={'year-' + year}>{year}</h2>
+            {JOURNAL.filter((entry) => entry.date.startsWith(year)).map((entry) => (
+              <Note key={entry.title} entry={entry} />
+            ))}
+          </section>
+        ))}
+      </details>
     </div>
   );
 }

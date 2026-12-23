@@ -10,6 +10,7 @@ export type Entry = {
   date: ShipDate;
   category: 'Projects' | 'Work' | 'Talks' | 'Writing';
   title: string;
+  summary?: string;
   paragraphs: string[];
   archived?: boolean;
   projects?: Project[];

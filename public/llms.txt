@@ -2,6 +2,10 @@
 
 > Wesley Coetzee, tech lead at IDEXX in Auckland, New Zealand. Projects, work, talks and writing about software engineering, AI agents and distributed systems.
 
+I’ve built software that steers power plants and a tiny pet that feeds on my Claude usage. Most of my side projects start with something I wish my Mac could do. Occasionally I get distracted by chess.
+
+Currently I lead four engineers building tools for veterinary clinics. Lately I’ve been working on how to tell what a coding agent actually tested.
+
 [Journal](https://wezzcoetzee.com/) · [CV](https://cv.wezzcoetzee.com) · [GitHub](https://github.com/wezzcoetzee) · [LinkedIn](https://www.linkedin.com/in/wesleycoetzee/)
 
 - 2026-12 · Pinch · [Pinch](https://github.com/wezzcoetzee/pinch) · [v0.1.0](https://github.com/wezzcoetzee/pinch/releases/tag/v0.1.0)

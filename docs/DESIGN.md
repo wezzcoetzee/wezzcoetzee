@@ -16,13 +16,13 @@ colors:
 typography:
   display:
     fontFamily: 'Arial, sans-serif'
-    fontSize: '10.85cqw'
+    fontSize: '11.6cqw'
     fontWeight: 700
-    letterSpacing: '-0.083em'
+    letterSpacing: '-0.08em'
     lineHeight: 0.97
   title:
     fontFamily: 'Georgia, Times New Roman, serif'
-    fontSize: '5.65cqw'
+    fontSize: '5.8cqw'
     fontWeight: 400
     letterSpacing: '-0.055em'
     lineHeight: 1
@@ -45,9 +45,10 @@ components:
   masthead:
     typography: '{typography.display}'
     textColor: '{colors.foreground}'
+  cover:
+    backgroundColor: '{colors.photo}'
   feature:
     typography: '{typography.title}'
-    backgroundColor: '{colors.photo}'
   note:
     typography: '{typography.body}'
     textColor: '{colors.foreground}'
@@ -55,9 +56,11 @@ components:
 
 # The Journal
 
-Wesley’s name leads the page. One italic sentence follows it. Put the role, location and CV above the rule so that the introduction stays short.
+Keep the role, location and CV above the rule. Follow Wesley’s name with an italic lead and a short personal introduction.
 
-The content sits in one centered column. The All view leads with a blue photograph, an event label, a serif headline and a link to the talk. A single row of filters serves every year. Use an underline as well as colour to mark the active choice.
+The wide blue conference photograph sits above the current work note. Use a monospaced caption with a link to the talk below the recent projects. Mark current work with an accent rule. Show a short summary under each recent project title and keep the full journal in a native disclosure below the talk.
+
+Use one filter row inside the archive. Mark the active category with an underline and colour.
 
 Use ink on warm paper in light mode and warm white on midnight blue in dark mode. Apply the same deep blue to the photo in both themes. Use semantic tokens from `src/app/globals.css` for interface colours.
 
