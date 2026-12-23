@@ -4,15 +4,19 @@ Single-page static portfolio, exported by Next.js and served from Cloudflare Pag
 
 ## Tech Stack
 
-| Layer     | Technology                                |
-| --------- | ----------------------------------------- |
-| Framework | Next.js 16 (App Router, `output: export`) |
-| UI        | React 19                                  |
-| Styling   | Tailwind CSS v4 (`@theme` in globals.css) |
-| Font      | System sans, serif and monospace          |
-| Tooling   | Bun, ESLint, Prettier, TypeScript         |
-| Hosting   | Cloudflare Pages                          |
-| Analytics | Google Analytics (gtag, lazy-loaded)      |
+| Layer     | Technology                                                                          |
+| --------- | ----------------------------------------------------------------------------------- |
+| Framework | Next.js 16 (App Router, `output: export`)                                           |
+| UI        | React 19                                                                            |
+| Styling   | Tailwind CSS v4 (`@theme` in globals.css)                                           |
+| Font      | System sans, serif and monospace                                                    |
+| Tooling   | Bun, ESLint, Prettier, TypeScript                                                   |
+| Hosting   | Cloudflare Pages                                                                    |
+| Analytics | Google Analytics (gtag, lazy-loaded) and Cloudflare Web Analytics (Pages injection) |
+
+Cloudflare Pages injects the Web Analytics beacon from `static.cloudflareinsights.com`.
+The beacon sends metrics to same-origin `/cdn-cgi/rum`, covered by the existing `connect-src 'self'`.
+[Cloudflare Web Analytics documentation](https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/)
 
 ## Directory Structure
 
