@@ -1,8 +1,10 @@
+import Image from 'next/image';
+import { GOTO } from '@/data/talks';
 import { Journal } from '@/components/Journal';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { JOURNAL } from '@/data';
 import { repository } from '@/data/journal';
-import { CV, HEADLINE, SITE_DESCRIPTION } from '@/data/intro';
+import { CV, LEAD, INTRO, CURRENTLY, SITE_DESCRIPTION } from '@/data/intro';
 const SITE_URL = 'https://wezzcoetzee.com';
 
 export default function Home() {
@@ -63,7 +65,21 @@ export default function Home() {
             <a href={CV}>CV ↗</a>
           </div>
           <h1>Wesley Coetzee</h1>
-          <p>{HEADLINE}</p>
+          <p className="lead">{LEAD}</p>
+          <p>{INTRO}</p>
+          <figure>
+            <div className="cover">
+              <Image {...GOTO.image} alt={GOTO.image.alt} loading="eager" fetchPriority="high" />
+            </div>
+            <figcaption>
+              GOTO Amsterdam · 2024
+              <a href="#talk">About the talk ↓</a>
+            </figcaption>
+          </figure>
+          <div className="currently">
+            <p className="eyebrow">Currently</p>
+            <p>{CURRENTLY}</p>
+          </div>
         </header>
         <main id="main-content">
           <Journal />

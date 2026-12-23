@@ -5,6 +5,7 @@ export const PROJECTS: Entry[] = [
     date: '2026-12',
     category: 'Projects',
     title: 'Pinch',
+    summary: 'Pin screenshots, text and colours above any Mac window.',
     paragraphs: [
       'Press ⌃ 1, drag a box around part of your screen and draw on it. Pin the result above every window, even when you switch Spaces. The clipboard works too, so you can keep a snippet of text or a colour swatch in sight.',
     ],
@@ -31,6 +32,7 @@ export const PROJECTS: Entry[] = [
     date: '2026-12',
     category: 'Projects',
     title: 'Stats',
+    summary: 'CPU and memory usage in two numbers.',
     paragraphs: [
       'Two numbers in the Mac menu bar tell me how hard the CPU is working and how much memory is in use. I built Stats in Swift with AppKit.',
     ],
@@ -69,6 +71,7 @@ export const PROJECTS: Entry[] = [
     date: '2026-11',
     category: 'Projects',
     title: 'Hearsay',
+    summary: 'Turn meetings into Obsidian notes, entirely on your Mac.',
     paragraphs: [
       'When a Slack huddle, Teams call or Google Meet starts, Hearsay asks before recording. WhisperKit transcribes both sides on the Mac and saves a Markdown note in Obsidian. For an in-person meeting, it can record from the laptop microphone alone.',
     ],
@@ -95,6 +98,7 @@ export const PROJECTS: Entry[] = [
     date: '2026-11',
     category: 'Projects',
     title: 'Openings',
+    summary: 'Practise the chess lines you keep getting wrong.',
     paragraphs: [
       'A chess opening looks simple until your opponent plays a different move. Openings lets you explore those branches on iPhone, iPad and Mac. You can practise against a scripted opponent and replay a line from its last fork.',
       'Miss a move and it comes straight back for review. Get it right and the next review moves further out.',

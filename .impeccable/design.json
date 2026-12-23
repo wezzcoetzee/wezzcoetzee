@@ -40,30 +40,38 @@
       "name": "Masthead",
       "kind": "custom",
       "refersTo": "masthead",
-      "description": "Name and tagline below a ruled metadata row.",
-      "html": "<header><div class=\"masthead\">Tech lead at IDEXX · Auckland, NZ</div><h1>Wesley Coetzee</h1><p>I like finding simple solutions to complex problems.</p></header>",
-      "css": "header h1 { font: 700 10.85cqw/.97 var(--font-sans); letter-spacing: -.083em; } header p { font: italic 3.6cqw/1.3 var(--font-serif); }"
+      "description": "Ruled metadata, name, italic lead and personal introduction.",
+      "html": "<header><div class=\"masthead\">Tech lead at IDEXX · Auckland, NZ</div><h1>Wesley Coetzee</h1><p class=\"lead\">I’ve built software that steers power plants and a tiny pet that feeds on my Claude usage.</p></header>",
+      "css": "header h1 { font: 700 11.6cqw/.97 var(--font-sans); letter-spacing: -.08em; } header .lead { font: italic clamp(1.2rem,4.05cqw,2rem)/1.22 var(--font-serif); }"
+    },
+    {
+      "name": "Conference photo",
+      "kind": "custom",
+      "refersTo": "cover",
+      "description": "Blue photograph with a caption linking to the talk.",
+      "html": "<figure><div class=\"cover\"><img src=\"/journal/goto.jpg\" alt=\"Sebastian Du Rand and Wesley Coetzee at GOTO Amsterdam 2024\" /></div><figcaption>GOTO Amsterdam · 2024 <a href=\"#talk\">About the talk ↓</a></figcaption></figure>",
+      "css": ".cover { display:block; aspect-ratio:2.85; overflow:hidden; background:var(--color-photo); } .cover img { width:100%; filter:grayscale(1); mix-blend-mode:luminosity; }"
     },
     {
       "name": "Featured talk",
       "kind": "custom",
       "refersTo": "feature",
-      "description": "Wide crop with an editorial title and a direct video link.",
-      "html": "<article class=\"feature\"><a class=\"cover\" href=\"https://www.youtube.com/watch?v=_8VDvfFzHAk\"><img src=\"/journal/goto.jpg\" alt=\"Wesley Coetzee and Sebastian Du Rand at GOTO\" /></a><h2>Inside Eneco’s Virtual Power Plant</h2></article>",
-      "css": ".cover { display:block; height:29cqw; overflow:hidden; background:var(--color-photo); } .cover img { width:100%; filter:grayscale(1); mix-blend-mode:luminosity; }"
+      "description": "Talk below recent projects.",
+      "html": "<article class=\"feature\" id=\"talk\"><h2>Inside Eneco’s Virtual Power Plant</h2><a class=\"watch\" href=\"https://www.youtube.com/watch?v=_8VDvfFzHAk\">Watch the talk ↗</a></article>",
+      "css": ".feature h2 { font: 5.8cqw/1 var(--font-serif); }"
     },
     {
       "name": "Journal note",
       "kind": "custom",
       "refersTo": "note",
-      "description": "Native disclosure with a month and title.",
-      "html": "<details><summary><time datetime=\"2026-12\">Dec</time><span>Pinch</span></summary><div class=\"note\">Pin screenshots above your windows.</div></details>",
-      "css": "summary { display:grid; grid-template-columns:8cqw 1fr auto; padding:2.4cqw 0; } summary::after { content:'+'; } details[open] summary::after { content:'−'; }"
+      "description": "Native disclosure with month, title and optional project summary.",
+      "html": "<details><summary><time datetime=\"2026-12\">Dec</time><span>Pinch<span class=\"description\">Pin screenshots, text and colours above any Mac window.</span></span></summary><div class=\"note\">Pin screenshots above your windows.</div></details>",
+      "css": "summary { display:grid; grid-template-columns:8cqw 1fr auto; padding:2.4cqw 0; } summary::after { content:'+'; } details[open] > summary::after { content:'−'; }"
     }
   ],
   "narrative": {
     "northStar": "The Journal",
-    "overview": "A single column of dated notes with one featured talk.",
+    "overview": "A personal introduction, conference photo, current work, recent projects, featured talk and filterable archive.",
     "keyCharacteristics": ["Warm paper and dark ink", "Monospaced dates", "Serif headlines"],
     "rules": [
       {
