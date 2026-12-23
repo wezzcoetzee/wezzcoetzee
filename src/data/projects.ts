@@ -22,10 +22,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/pinch.jpg',
+      src: '/journal/pinch.webp',
       alt: 'Pinch showing a chart, a text note and a blue colour swatch pinned above a report',
-      width: 1280,
-      height: 564,
+      width: 1920,
+      height: 1200,
     },
   },
   {
@@ -48,6 +48,12 @@ export const PROJECTS: Entry[] = [
         url: 'https://github.com/wezzcoetzee/stats/releases/tag/v0.1.0',
       },
     ],
+    image: {
+      src: '/journal/stats.webp',
+      alt: 'Stats showing CPU history, individual cores and the busiest processes',
+      width: 1920,
+      height: 1200,
+    },
   },
   {
     date: '2026-11',
@@ -66,6 +72,12 @@ export const PROJECTS: Entry[] = [
         url: 'https://github.com/wezzcoetzee/pomodoro/releases/tag/v0.1.0',
       },
     ],
+    image: {
+      src: '/journal/pomodoro.webp',
+      alt: 'Pomodoro showing a focus timer and six days of completed sessions',
+      width: 1552,
+      height: 960,
+    },
   },
   {
     date: '2026-11',
@@ -88,10 +100,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/hearsay.jpg',
+      src: '/journal/hearsay.webp',
       alt: 'A speaker-labelled meeting note in Obsidian',
-      width: 1480,
-      height: 926,
+      width: 1920,
+      height: 1200,
     },
   },
   {
@@ -110,10 +122,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/gambit.jpg',
+      src: '/journal/gambit.webp',
       alt: 'The chessboard and possible replies in Openings on iPad',
-      width: 960,
-      height: 720,
+      width: 1920,
+      height: 1440,
     },
   },
   {
@@ -136,10 +148,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/hoarder.jpg',
+      src: '/journal/hoarder.webp',
       alt: 'Hoarder shows the cleanup command before it runs',
-      width: 1480,
-      height: 926,
+      width: 1920,
+      height: 1200,
     },
   },
   {
@@ -159,6 +171,12 @@ export const PROJECTS: Entry[] = [
         url: 'https://github.com/wezzcoetzee/metronome/releases/tag/v0.1.0',
       },
     ],
+    image: {
+      src: '/journal/metronome.webp',
+      alt: 'Metronome playing at 120 BPM in the numeric and grid layouts',
+      width: 1232,
+      height: 786,
+    },
   },
   {
     date: '2026-11',
@@ -180,10 +198,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/notchivity.jpg',
+      src: '/journal/notchivity.webp',
       alt: 'Notchivity showing usage, spend and open pull requests',
-      width: 960,
-      height: 600,
+      width: 1920,
+      height: 1200,
     },
   },
   {
@@ -205,6 +223,12 @@ export const PROJECTS: Entry[] = [
         url: 'https://github.com/wezzcoetzee/jarvis/releases/tag/v0.1.0',
       },
     ],
+    image: {
+      src: '/journal/jarvis.webp',
+      alt: 'Jarvis showing matching notes as you type above the Mac Dock',
+      width: 1920,
+      height: 1200,
+    },
   },
   {
     date: '2026-11',
@@ -225,6 +249,12 @@ export const PROJECTS: Entry[] = [
         url: 'https://github.com/wezzcoetzee/tokengochi/releases/tag/v0.1.1',
       },
     ],
+    image: {
+      src: '/journal/tokengochi.webp',
+      alt: 'Tokengochi showing a thriving pet and a sick pet alongside Claude usage',
+      width: 1232,
+      height: 966,
+    },
   },
   {
     date: '2026-11',
@@ -247,10 +277,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/privacypods.jpg',
+      src: '/journal/privacypods.webp',
       alt: 'PrivacyPods concept showing the same document sharp and blurred',
-      width: 960,
-      height: 600,
+      width: 1920,
+      height: 1200,
     },
   },
   {
@@ -274,10 +304,10 @@ export const PROJECTS: Entry[] = [
       },
     ],
     image: {
-      src: '/journal/transport-planner-nz.jpg',
+      src: '/journal/transport-planner-nz.webp',
       alt: 'Auckland bus options and a countdown to leaving the office',
-      width: 960,
-      height: 600,
+      width: 1920,
+      height: 1200,
     },
   },
   {
@@ -295,6 +325,12 @@ export const PROJECTS: Entry[] = [
       },
     ],
     steps: ['Hermes asks', 'I approve', 'Browser signs in'],
+    image: {
+      src: '/journal/agentvault.svg',
+      alt: 'AgentVault asks for approval before a browser signs in with a password from macOS Keychain',
+      width: 960,
+      height: 430,
+    },
   },
   {
     date: '2026-10',
