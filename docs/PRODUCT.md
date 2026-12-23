@@ -10,13 +10,13 @@ Recruiters, founders/collaborators, and technical peers, visiting in roughly equ
 
 ## Product Purpose
 
-The personal site of Wesley Coetzee, an engineer building software with AI agents, grounded in years of distributed systems and blockchain infrastructure work (currently Tech Lead at Idexx). Its job is to show what he is building right now and make it worth coming back to. Success is a follow: a visitor subscribes on X or GitHub because the stream of shipped experiments looks like it will keep being interesting. Inbound role or project messages are a welcome second-order effect.
+The personal site of Wesley Coetzee, an engineer building software with AI agents, grounded in years of distributed systems and blockchain infrastructure work (currently Tech Lead at IDEXX). Its job is to show what he is building right now and make it worth coming back to. Success is a follow: a visitor subscribes on X or GitHub because the stream of shipped experiments looks like it will keep being interesting. Inbound role or project messages are a welcome second-order effect.
 
 ## Brand Personality
 
 Precise, curious, confident.
 
-Voice is plainspoken and senior: no hedging, no marketing varnish, no performative humility. Tone leans editorial rather than promotional. Where there's emotion, it's quiet: credibility first, then intrigue, then approachability. The interface should feel like a live workbench inside a senior engineer's notebook: restrained, but visibly in motion, with new experiments landing often enough that a return visit shows something new.
+Voice is plainspoken and senior: no hedging, no marketing varnish, no performative humility. Tone leans editorial rather than promotional. Where there's emotion, it's quiet: credibility first, then intrigue, then approachability. The interface should feel like a live workbench inside a senior engineer's notebook: restrained, but typographically clear, with new experiments landing often enough that a return visit shows something new.
 
 Reference: the Linear changelog, for its cadence. Every entry is dated and earns its place, and the steady rhythm of releases is itself the signal.
 
@@ -37,4 +37,4 @@ Reference: the Linear changelog, for its cadence. Every entry is dated and earns
 
 ## Accessibility & Inclusion
 
-WCAG AA baseline across both themes, with visible focus states on every interactive element. Honor `prefers-reduced-motion` (already wired through globals.css): entrance animations collapse to near-zero duration. Both dark (default) and light themes must hold contrast independently; light mode is not a degraded mode. No information conveyed by color alone.
+WCAG AA baseline across both themes, with visible focus states on every interactive element. Honor `prefers-reduced-motion` (already wired through globals.css): the theme control respects this preference. Both dark (default) and light themes must hold contrast independently; light mode is not a degraded mode. No information conveyed by color alone.

@@ -1,48 +1,21 @@
 # Frontend
 
-## Component Tree
+The home page renders a masthead, the journal and a footer. The 404 and metadata routes are also statically exported. Cloudflare handles retired URLs through `public/_redirects`.
 
-```
-RootLayout (layout.tsx)
-└── Home (page.tsx)
-    ├── SiteHeader
-    │   └── ThemeToggle      'use client'
-    ├── WorkList             'use client'
-    │   └── DatedRow
-    ├── MediaList
-    │   └── DatedRow
-    └── SocialLinks (footer)
-```
+## Editing the journal
 
-`ThemeToggle` (localStorage, DOM) and `WorkList` (expand state) are the only client components. Entrance motion is CSS (`.fade-in`, `.rise-in`).
+Add an `Entry` in `src/data/projects.ts`, `work.ts`, `writing.ts` or `talks.ts`. Use the first public release month when available, otherwise the repository creation month. A year alone is valid for undated milestones. The index sorts by descending date. Entries in the same month keep their source order.
 
-Conventions: named exports (default only for route files), Tailwind classes inline, inline SVG icons, no CSS modules.
+The Projects filter matches every entry with a nonempty `projects` list, including client work and article companion code. Group related repositories within one entry. Give each project a name and optionally a repository slug and short description. List each once so the Person schema stays accurate.
 
-## Data
+The feature uses the named GOTO entry. Its first link is the full recording. The photo comes from the GOTO Conferences video thumbnail. The other images in `public/journal` come from the linked project READMEs. Preserve image dimensions and alt text when changing assets.
 
-All content is static TypeScript in `src/data/`, re-exported from `src/data/index.ts`:
+## Behaviour
 
-- `work.ts`: `WORK`, rendered by `WorkList` and used for `workExample` in the Person JSON-LD
-- `media.ts`: `MEDIA`, rendered by `MediaList`
-- `ship-date.ts`: every entry carries a `date` (`'YYYY-MM'`, or `'YYYY'` when the month is unknown). Both lists pass through `newestFirst`, so new entries can go anywhere in the array. `formatShipDate` renders `Oct 2026` / `2024`.
+The skip link targets the main journal. Native radio inputs filter the journal through CSS. Each year contains expandable details elements, and empty years disappear under a filter. The feature appears under All. The page is usable without JavaScript.
 
-Both lists render through `DatedRow`: title, italic detail (project one-liner or publication), and a `<time>` on the right.
+Only the screenshot dialog and footer theme control use client components. The dialog restores focus on close. The theme script applies a saved choice or the system preference before paint.
 
-Social links live in `SocialLinks.tsx`; the Person schema keeps its own `sameAs` list in `page.tsx`.
+## Discovery
 
-## Routing
-
-One route, `/`. Retired `/work/*` URLs are 301'd by `public/_redirects`.
-
-## SEO
-
-- `layout.tsx`: metadata, OpenGraph, Twitter card, canonical, robots directives
-- `page.tsx`: Person JSON-LD
-- `sitemap.ts`, `robots.ts`: generated at build
-- `public/llms.txt`, `public/llms-full.txt`: LLM discoverability
-
-## Accessibility
-
-- Skip-to-content link targeting `#main-content`
-- Sections labelled via `aria-labelledby`
-- `prefers-reduced-motion` collapses all animation and transitions
+Metadata and analytics live in `layout.tsx`. Footer links and Person JSON-LD live in `page.tsx`. The social image, robots file and sitemap are generated at build time. Update both public LLM files with the journal.

@@ -2,68 +2,47 @@ import { ImageResponse } from 'next/og';
 import { HEADLINE } from '@/data/intro';
 
 export const dynamic = 'force-static';
-
-export const alt = `Wesley Coetzee: ${HEADLINE}`;
+export const alt = `Wesley Coetzee · ${HEADLINE}`;
 export const size = { width: 1200, height: 630 };
 export const contentType = 'image/png';
 
-/** Satori can't read next/font, so pull the exact Geist Mono subset from Google Fonts at build time. */
-async function geistMono(weight: 500 | 700, text: string) {
-  const css = await fetch(
-    `https://fonts.googleapis.com/css2?family=Geist+Mono:wght@${weight}&text=${encodeURIComponent(text)}`
-  ).then((res) => res.text());
-  const url = css.match(/src: url\((.+?)\) format/)?.[1];
-  if (!url) throw new Error(`Geist Mono ${weight} not found in Google Fonts response`);
-  return fetch(url).then((res) => res.arrayBuffer());
-}
+// ImageResponse runs outside the page, so it cannot resolve CSS variables.
+const paper = '#faf7f0';
+const ink = '#161a27';
+const accent = '#244bbb';
 
-const NAME = 'Wesley Coetzee';
-const DOMAIN = '# wezzcoetzee.com';
-
-/** Mirrors the home page: true black, name, the h1, the domain. No decoration. */
-export default async function Image() {
-  const [medium, bold] = await Promise.all([
-    geistMono(500, NAME + DOMAIN),
-    geistMono(700, HEADLINE),
-  ]);
-
+export default function Image() {
   return new ImageResponse(
     <div
       style={{
-        width: '100%',
-        height: '100%',
         display: 'flex',
         flexDirection: 'column',
-        justifyContent: 'space-between',
-        padding: '80px 96px',
-        background: '#000000',
-        fontFamily: 'Geist Mono',
+        width: '100%',
+        height: '100%',
+        padding: '72px 84px',
+        color: ink,
+        background: paper,
       }}
     >
-      <div style={{ fontSize: 32, fontWeight: 500, color: '#fafafa' }}>{NAME}</div>
       <div
         style={{
-          fontSize: 68,
-          fontWeight: 700,
-          lineHeight: 1.15,
-          letterSpacing: '-0.02em',
-          color: '#fafafa',
-          maxWidth: 960,
+          display: 'flex',
+          justifyContent: 'space-between',
+          fontSize: 26,
+          letterSpacing: 1,
+          borderBottom: '6px solid ' + ink,
+          paddingBottom: 18,
         }}
       >
-        {HEADLINE}
+        <span>TECH LEAD AT IDEXX</span>
+        <span>AUCKLAND, NZ</span>
       </div>
-      <div style={{ display: 'flex', gap: 16, fontSize: 28, fontWeight: 500, color: '#7a7a7a' }}>
-        <span style={{ color: '#7a96d6' }}>#</span>
-        <span>wezzcoetzee.com</span>
+      <div style={{ fontSize: 120, fontWeight: 700, letterSpacing: '-0.07em', marginTop: 40 }}>
+        Wesley Coetzee
       </div>
+      <div style={{ fontSize: 44, marginTop: 24 }}>{HEADLINE}</div>
+      <div style={{ fontSize: 30, marginTop: 'auto', color: accent }}>wezzcoetzee.com</div>
     </div>,
-    {
-      ...size,
-      fonts: [
-        { name: 'Geist Mono', data: medium, weight: 500, style: 'normal' },
-        { name: 'Geist Mono', data: bold, weight: 700, style: 'normal' },
-      ],
-    }
+    size
   );
 }

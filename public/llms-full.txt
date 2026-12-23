@@ -1,531 +1,311 @@
 # Wesley Coetzee
 
-> I build software with AI agents. I’m a tech lead at Idexx with a background in distributed systems and blockchain infrastructure. I have a habit of turning minor inconveniences into side projects.
+> Wesley Coetzee, tech lead at IDEXX in Auckland, New Zealand. Projects, work, talks and writing about software engineering, AI agents and distributed systems.
 
-Based in Auckland, New Zealand, Wesley has spent 10+ years building scalable software systems and leading engineering teams across fintech, energy, and veterinary diagnostics.
+[Journal](https://wezzcoetzee.com/) · [CV](https://cv.wezzcoetzee.com) · [GitHub](https://github.com/wezzcoetzee) · [LinkedIn](https://www.linkedin.com/in/wesleycoetzee/)
 
-Wesley Coetzee is a hands-on engineering leader with expertise in full-stack development, distributed systems, and cloud infrastructure. He has held roles ranging from junior developer to Tech Lead and Principal Software Engineer, working across companies such as Derivco, Eneco, and Idexx. He won the Tesla Innovation Award in 2017 and spoke at GoTo Amsterdam 2024.
+## 2026-12 · Pinch
 
----
+Press ⌃ 1, drag a box around part of your screen and draw on it. Pin the result above every window, even when you switch Spaces. The clipboard works too, so you can keep a snippet of text or a colour swatch in sight.
 
-## Home Page
+[Pinch](https://github.com/wezzcoetzee/pinch) · [v0.1.0](https://github.com/wezzcoetzee/pinch/releases/tag/v0.1.0)
 
-**URL:** https://wezzcoetzee.com/
+## 2026-12 · Stats
 
-### Introduction
+Two numbers in the Mac menu bar tell me how hard the CPU is working and how much memory is in use. I built Stats in Swift with AppKit.
 
-Wesley Coetzee is a Tech Lead and Principal Software Engineer based in Auckland, New Zealand. He builds scalable solutions and leads engineering teams to deliver exceptional products.
+[Stats](https://github.com/wezzcoetzee/stats) · [v0.1.0](https://github.com/wezzcoetzee/stats/releases/tag/v0.1.0)
 
-**Roles:** Tech Lead, Principal Software Engineer  
-**Location:** Auckland, New Zealand
+## 2026-11 · Pomodoro
 
-### About
+A focus timer for the Mac that turns completed sessions into streaks.
 
-#### Journey
+[Pomodoro](https://github.com/wezzcoetzee/pomodoro) · [v0.1.0](https://github.com/wezzcoetzee/pomodoro/releases/tag/v0.1.0)
 
-10+ years in software engineering, from junior developer to Tech Lead and Principal Software Engineer. Built casino platforms at Derivco, a Virtual Power Plant at Eneco, and now leading mass communications at Idexx.
+## 2026-11 · Hearsay
 
-Won the Tesla Innovation Award in 2017 and spoke at GoTo Amsterdam 2024. Now based in Auckland, still hands-on with code.
+When a Slack huddle, Teams call or Google Meet starts, Hearsay asks before recording. WhisperKit transcribes both sides on the Mac and saves a Markdown note in Obsidian. For an in-person meeting, it can record from the laptop microphone alone.
 
-#### Expertise
+[Hearsay](https://github.com/wezzcoetzee/hearsay) · [v0.1.0](https://github.com/wezzcoetzee/hearsay/releases/tag/v0.1.0)
 
-Full-stack with C#, TypeScript, and Go. Deep experience in distributed systems, event-driven architecture, and cloud infrastructure on Azure and AWS.
+## 2026-11 · Openings
 
-Comfortable across the stack — from React and Next.js frontends to Kafka-driven microservices and Kubernetes deployments.
+A chess opening looks simple until your opponent plays a different move. Openings lets you explore those branches on iPhone, iPad and Mac. You can practise against a scripted opponent and replay a line from its last fork.
 
-#### Leadership
+Miss a move and it comes straight back for review. Get it right and the next review moves further out.
 
-Led cross-functional teams of developers and automation engineers. Focus on mentorship, clear communication, and creating environments where engineers grow.
+[Openings](https://github.com/wezzcoetzee/gambit)
 
-Experience orchestrating migrations, establishing CI/CD pipelines, and improving engineering processes across organisations.
+## 2026-11 · Hoarder
 
----
+A Git worktree can take up gigabytes and still contain uncommitted work. Hoarder checks what’s in it and shows the exact cleanup command before you run it. It can also check other Macs and Linux machines on your tailnet. I can check old worktrees, Docker data and package caches from one menu.
 
+[Hoarder](https://github.com/wezzcoetzee/hoarder) · [v0.1.0](https://github.com/wezzcoetzee/hoarder/releases/tag/v0.1.0)
 
-## Projects
+## 2026-11 · Metronome
 
-### GRVT TypeScript SDK
+A Mac metronome you can control from the keyboard while you practise.
 
-**URL:** https://github.com/wezzcoetzee/grvt  
-**Tagline:** Deno-first TypeScript SDK for GRVT Exchange  
-**Role:** Creator  
-**Technologies:** TypeScript, Deno, Node.js, WebSocket, EIP-712  
-**Date:** 2026-01-24
+[Metronome](https://github.com/wezzcoetzee/metronome) · [v0.1.0](https://github.com/wezzcoetzee/metronome/releases/tag/v0.1.0)
 
-A Deno-first, NPM-compatible TypeScript SDK for interacting with the GRVT Exchange. Provides both a high-level CCXT-style client for familiar trading patterns and a raw API client for advanced control. Features full type safety, cross-platform compatibility (Deno, Node.js, Bun, browsers), and supports real-time WebSocket subscriptions for market data.
+## 2026-11 · Notchivity
 
-**Highlights:**
-- Full TypeScript support with typed requests, responses, and enums
-- Cross-platform: works in Deno, Node.js, Bun, and browsers
-- CCXT-compatible interface for familiar trading patterns
-- Real-time orderbook, ticker, and trade subscriptions via WebSocket
+I put usage across Claude, Codex and Grok accounts next to my open pull requests in the Mac’s notch. A glance tells me when a check fails or a review comes in.
 
-**Links:**
-- GitHub: https://github.com/wezzcoetzee/grvt
-- Documentation: https://wezzcoetzee.gitbook.io/grvt-docs
-- NPM: https://www.npmjs.com/package/@wezzcoetzee/grvt
-- JSR: https://jsr.io/@wezzcoetzee/grvt
+[Notchivity](https://github.com/wezzcoetzee/notchivity) · [v0.1.0](https://github.com/wezzcoetzee/notchivity/releases/tag/v0.1.0)
 
----
+## 2026-11 · Jarvis
 
-### Trading Lab
+A replacement for the Mac Dock with a box for notes and questions. Jarvis hands them to Claude Code in my Obsidian vault.
 
-**URL:** https://tradinglab.vip  
-**Tagline:** Data driven trading signals for the crypto market  
-**Role:** Creator  
-**Technologies:** Next.js, React, TypeScript, Tailwind CSS  
-**Date:** 2026-02-02
+[Jarvis](https://github.com/wezzcoetzee/jarvis) · [v0.1.0](https://github.com/wezzcoetzee/jarvis/releases/tag/v0.1.0)
 
-This project removes the guesswork from momentum trading by backtesting three critical pillars: trend direction, capital efficiency, and risk protection. It calculates the optimal Moving Average and Leverage settings while using an ATR Trailing Stop to ensure exits are dictated by market volatility, not emotion.
+## 2026-11 · Tokengochi
 
-**Highlights:**
-- Data driven trading
-- Educational content on momentum based strategies
-- Back test real data
-- Helps traders develop disciplined trading habits
+A little menu bar pet that lives on Claude usage. The usage tracking later became part of Notchivity.
 
-**Links:**
-- Site: https://tradinglab.vip
-- GitHub: https://github.com/wezzcoetzee/tradinglab
+[Tokengochi](https://github.com/wezzcoetzee/tokengochi) · [v0.1.1](https://github.com/wezzcoetzee/tokengochi/releases/tag/v0.1.1)
 
----
+## 2026-11 · PrivacyPods
 
-### Solana DCA Bot
+What if your Mac could blur the screen you’ve just looked away from? PrivacyPods uses head direction from AirPods to decide which screen to cover. Losing the signal alone never triggers a lock.
 
-**URL:** https://github.com/wezzcoetzee/solana-dca-bot  
-**Tagline:** Automated dollar-cost averaging into Bitcoin on Solana  
-**Role:** Creator  
-**Technologies:** Solana, Rust, TypeScript, Web3  
-**Date:** 2024-01-10
+Prototype. The head tracking, blur and lock behaviour still need testing with paired AirPods.
 
-An automated trading bot built on the Solana blockchain that implements dollar-cost averaging (DCA) strategy for Bitcoin purchases. The bot executes scheduled buys at regular intervals, helping users accumulate Bitcoin without trying to time the market. Leverages Solana for low transaction fees and fast execution times.
+[PrivacyPods](https://github.com/wezzcoetzee/privacypods) · [v0.1.0](https://github.com/wezzcoetzee/privacypods/releases/tag/v0.1.0)
 
-**Highlights:**
-- Automated DCA strategy execution
-- Low fees using Solana blockchain
-- Configurable purchase intervals and amounts
-- Removes emotional decision-making from investing
+## 2026-11 · NZ Transport Planner
 
-**Links:**
-- GitHub: https://github.com/wezzcoetzee/solana-dca-bot
+The question I need answered at work is “When do I leave my desk?” NZ Transport Planner checks Auckland’s bus timetable for direct routes and trips with one transfer, then counts down in the Mac menu bar.
 
----
+Miss the bus and it suggests the next one. Miss that one too and the reminders go quiet.
 
-### Email Verification Service
+[NZ Transport Planner](https://github.com/wezzcoetzee/transport-planner-nz) · [v0.1.1](https://github.com/wezzcoetzee/transport-planner-nz/releases/tag/v0.1.1)
 
-**URL:** https://github.com/wezzcoetzee/email-verification  
-**Tagline:** High-performance email validation at scale  
-**Role:** Creator  
-**Technologies:** Go, SMTP, DNS, MX Records  
-**Date:** 2025-12-22
+## 2026-10 · AgentVault
 
-A robust email verification service built in Go that validates email addresses at scale. The service performs comprehensive checks including syntax validation, domain verification, MX record lookups, and SMTP verification to determine if an email address is deliverable. Designed for high throughput and reliability, making it ideal for cleaning mailing lists and preventing bounces.
+How do I let an agent sign in without handing it my password? In this prototype, Hermes asks for access. I can approve the request with Touch ID, and a separate browser enters the password.
 
-**Highlights:**
-- Built in Go for maximum performance and concurrency
-- Comprehensive validation including syntax, domain, and SMTP checks
-- Scales to handle large email lists efficiently
-- Reduces bounce rates and improves deliverability
+The agent gets a signed-in session. The password stays out of its conversation.
 
-**Links:**
-- GitHub: https://github.com/wezzcoetzee/email-verification
+[AgentVault](https://github.com/wezzcoetzee/hermes-password-manager)
 
----
+## 2026-10 · Wezzkit
 
-### Solidity Tips and Tricks
+A collection of useful tools in one Chrome extension, including page capture and easier reading on GitHub.
 
-**URL:** https://coinsbench.com/solidity-tips-and-trick-5201d08ce49f  
-**Tagline:** Practical tips for your Solidity learning journey  
-**Role:** Author  
-**Technologies:** Solidity, Hardhat, Smart Contracts, Web3  
-**Date:** 2023-08-15
+SnipSnapp — The earlier extension that copies web pages as Markdown. I brought that workflow into Wezzkit.
 
-An article sharing practical tips and tricks learned along the Solidity development journey. Covers debugging with console.log, pragma version locking, handling Stack Too Deep errors, public variable getters, and working with nested mappings.
+[Wezzkit](https://github.com/wezzcoetzee/wezzkit) · [SnipSnapp](https://github.com/wezzcoetzee/snipsnapp)
 
-**Highlights:**
-- Debugging smart contracts with console.log
-- Why you should lock pragma versions
-- Solving Stack Too Deep errors
-- Working with nested mappings
+## 2026-10 · Gardena Plugin
 
-**Links:**
-- Article: https://coinsbench.com/solidity-tips-and-trick-5201d08ce49f
+A Homebridge plugin that lets me control Gardena Bluetooth watering devices from Apple Home.
 
----
+[Gardena Plugin](https://github.com/wezzcoetzee/gardena-plugin)
 
-### WETH Permit Exploit
+## 2026-09 · Eufy Vacuum Plugin
 
-**URL:** https://coinsbench.com/erc20-exploit-with-weth-1c4ea02a52d8  
-**Tagline:** Demonstrating ERC20 permit vulnerabilities in DeFi  
-**Role:** Author  
-**Technologies:** Solidity, Foundry, Security Research, DeFi  
-**Date:** 2024-11-01
+A Homebridge plugin that connects Eufy Clean robot vacuums to Apple Home through Matter.
 
-A security research project demonstrating a vulnerability in ERC20 token interactions. The exploit targets WETH's lack of a permit function, showing how an attacker can bypass authentication by submitting an empty signature to fraudulently transfer funds through a bank contract's accounting system.
+[Eufy Vacuum Plugin](https://github.com/wezzcoetzee/eufy-vacuum-plugin)
 
-**Highlights:**
-- Demonstrates real-world DeFi vulnerability
-- Shows how missing permit validation can be exploited
-- Built with Foundry testing framework
-- Educational resource for smart contract security
+## 2026-07 · Four ways to automate a trade
 
-**Links:**
-- Article: https://coinsbench.com/erc20-exploit-with-weth-1c4ea02a52d8
-- GitHub: https://github.com/wezzcoetzee/weth-permit-exploit
+I tried three approaches on Hyperliquid and built a recurring purchase bot for Solana.
 
----
+Copy Trade Bot — Follow positions taken by selected wallets.
 
-### BETH Stack
+Smart DCA Bot — Compare daily Bitcoin purchases of varying sizes with a fixed daily amount.
 
-**URL:** https://medium.com/@wezzcoetzee/the-beth-stack-c5887a606ed3  
-**Tagline:** Hypermedia-driven web apps with great DX  
-**Role:** Creator  
-**Technologies:** Bun, Elysia, Turso, HTMX, TypeScript, Drizzle  
-**Date:** 2024-10-15
+Moving Average Bot — Use moving average crossovers to trigger trades.
 
-An opinionated hypermedia-driven web framework that prioritises developer experience while maintaining amazing performance. The BETH stack combines Bun as the runtime, Elysia as the web framework, Turso for serverless SQLite, and HTMX for interactive UIs without heavy JavaScript. Built to demonstrate how modern web apps can be fast, type-safe, and simple.
+Solana DCA Bot — Buy a chosen token with USDC on a schedule and send updates to Telegram.
 
-**Highlights:**
-- Hypermedia-driven architecture using HTMX
-- End-to-end type safety with Elysia and TypeScript
-- Serverless edge database with Turso
-- Blazing fast runtime with Bun
+[Copy Trade Bot](https://github.com/wezzcoetzee/copy-trade-bot) · [Smart DCA Bot](https://github.com/wezzcoetzee/smart-dca-bot) · [Moving Average Bot](https://github.com/wezzcoetzee/moving-average-bot) · [Solana DCA Bot](https://github.com/wezzcoetzee/solana-dca-bot)
 
-**Links:**
-- Article: https://medium.com/@wezzcoetzee/the-beth-stack-c5887a606ed3
-- GitHub: https://github.com/wezzcoetzee/beth-stack
+## 2026-07 · Hyperdash
 
----
+An iPhone app for following Hyperliquid wallets. Widgets show what’s happening, and Face ID confirms each trade.
 
-### Printable CV
+[Hyperdash](https://github.com/wezzcoetzee/hyperdash)
 
-**URL:** https://cv.wezzcoetzee.com  
-**Tagline:** A hostable CV that prints beautifully  
-**Role:** Creator  
-**Technologies:** Next.js, React, TypeScript, CSS Print Styles  
-**Date:** 2023-05-01
+## 2026-05 · TradingView MCP Bridge
 
-A web-based CV solution that can be hosted online and prints to a clean, professional PDF. Built with the idea that your CV should be accessible online while still producing high-quality print output. Features responsive design for web viewing and optimised print styles for when you need a physical copy.
+A bridge between Claude Code and TradingView Desktop for reading charts and working on Pine Script locally.
 
-**Highlights:**
-- Dual-purpose: web and print optimised
-- Always up-to-date online version
-- Professional print output with proper formatting
-- Open source — fork and customise for your own use
+[TradingView MCP Bridge](https://github.com/wezzcoetzee/tradingview-mcp)
 
-**Links:**
-- View CV: https://cv.wezzcoetzee.com
-- GitHub: https://github.com/wezzcoetzee/printable-cv
+## 2026-05 · Hyperliquid Go SDK
 
----
+I ported the Hyperliquid TypeScript SDK to Go. The test I cared about was whether the same action produced exactly the same bytes for signing in both languages.
 
-### Pinch
+I captured examples from the TypeScript SDK and used them as fixtures for the Go tests. A one-byte difference is enough to fail the comparison.
 
-**URL:** https://github.com/wezzcoetzee/pinch  
-**Tagline:** Capture, mark up and pin screenshots  
-**Role:** Creator  
-**Technologies:** Swift, AppKit, Vision, macOS  
-**Date:** 2026-12
+[Hyperliquid Go SDK](https://github.com/wezzcoetzee/hyperliquid-go)
 
-A lightweight macOS menu bar app for capturing the screen, marking it up and pinning pictures, text and colours above your windows. Mark up with boxes, arrows, numbered steps, mosaic and text, copy the text out of any capture with Apple's Vision framework, and rebind every shortcut in a TOML file. Plain AppKit with no dependencies, and nothing animates while idle.
+## 2026-05 · Hyperliquid CLI
 
----
+A terminal client for Hyperliquid. Agents can inspect the command schema and read the results as JSON.
 
-### Stats
+[Hyperliquid CLI](https://github.com/wezzcoetzee/hyperliquid-cli)
 
-**URL:** https://github.com/wezzcoetzee/stats  
-**Tagline:** Tiny CPU and memory monitor for the menu bar  
-**Role:** Creator  
-**Technologies:** Swift, AppKit, macOS  
-**Date:** 2026-12
+## 2026-04 · Leading Vello’s marketing platform
 
-A tiny macOS menu bar monitor showing CPU and memory at a glance. Click it for two minutes of history, a bar per core, temperature and frequency, memory pressure split the way Activity Monitor does, and the busiest processes, which you can quit from the list. Uses 17 MB and 0.4% of one core.
+I became Tech Lead at IDEXX in April. I lead four engineers building the email and SMS campaign tools veterinary clinics use to reach pet owners.
 
----
+I’m also on the team building our software factory. Our Intent Spec Plan sets out the goal, the behaviour we expect and how the agent should approach the work.
 
-### Hoarder
+I want an engineer to pick any requirement and see what the agent checked, what passed and what still needs a human decision.
 
-**URL:** https://github.com/wezzcoetzee/hoarder  
-**Tagline:** Reclaim the disk space agents leave behind  
-**Role:** Creator  
-**Technologies:** Swift, macOS, SSH  
-**Date:** 2026-11
+I also build and distribute AI plugins and skills for teams across IDEXX.
 
-A macOS menu bar app that watches free disk space and finds what agent coding leaves behind: git worktrees, node_modules, Docker build cache and images, and package manager caches. Each finding gets a verdict and the command that reclaims it. Other machines on your tailnet, Linux or Mac, can be watched and cleaned from the same popover over SSH.
+Vello (IDEXX)
 
----
+## 2026-01 · GRVT TypeScript SDK
 
-### Metronome
+A TypeScript client for the GRVT exchange with real-time market data over WebSockets. It runs in Deno, Node and Bun.
 
-**URL:** https://github.com/wezzcoetzee/metronome  
-**Tagline:** Keyboard-friendly metronome for macOS  
-**Role:** Creator  
-**Technologies:** Swift, macOS  
-**Date:** 2026-11
+[GRVT TypeScript SDK](https://github.com/wezzcoetzee/grvt) · [0.1.0-alpha.1](https://github.com/wezzcoetzee/grvt/releases/tag/0.1.0-alpha.1)
 
-A precise, keyboard-friendly metronome for macOS 14 and later, built for practising instruments at home.
+## 2026-01 · Claude Code Config
 
----
+The rules, hooks and skills I use with Claude Code, collected in one place.
 
-### Jarvis
+[Claude Code Config](https://github.com/wezzcoetzee/claude-code-config)
 
-**URL:** https://github.com/wezzcoetzee/jarvis  
-**Tagline:** macOS Dock with a Claude Code capture box  
-**Role:** Creator  
-**Technologies:** Swift, TypeScript, Claude Code, Obsidian  
-**Date:** 2026-10
+## 2026-01 · Trading Lab (archived)
 
-A replacement for the macOS Dock with a capture box built in. Press Option+Space from anywhere, type what you just did or want to find, and Jarvis hands it to Claude Code running inside your Obsidian vault, which saves the note in the right place or finds it for you. Jarvis also watches for meeting recordings and drafts follow-ups and decisions for you to approve.
+I built Trading Lab to test trading strategies against historical prices and see how changing the rules affected the results.
 
----
+[Trading Lab](https://github.com/wezzcoetzee/tradinglab)
 
-### PrivacyPods
+## 2025-12 · Email Verification
 
-**URL:** https://github.com/wezzcoetzee/privacypods  
-**Tagline:** Blur your screen when you look away  
-**Role:** Creator  
-**Technologies:** Swift, macOS, AirPods head tracking  
-**Date:** 2026-10
+A Go service that divides email verification across a pool of workers so multiple checks can run at once.
 
-Uses AirPods head tracking to blur your screens when you look away and lock the Mac when you walk off. Lives in the menu bar with no Dock icon.
+[Email Verification](https://github.com/wezzcoetzee/email-verification)
 
----
+## 2025-12 · Joining IDEXX in Auckland
 
-### NZ Transport Planner
+I joined as a Senior Software Engineer and helped shape Vello’s marketing platform. I built MCP servers so teams could query platform usage and improved monitoring with Datadog.
 
-**URL:** https://github.com/wezzcoetzee/transport-planner-nz  
-**Tagline:** Know when to leave for the bus  
-**Role:** Creator  
-**Technologies:** Swift, macOS, Auckland Transport GTFS  
-**Date:** 2026-10
+## 2025-06 · Eneco’s Virtual Power Plant
 
-A macOS menu bar app that tells you when to walk out of the office so you arrive at the stop just before the bus, using Auckland Transport timetable data. An independent community project, not affiliated with Auckland Transport.
+The assets we steered represented more than 50% of Dutch electricity demand. As Principal Software Engineer, I led four developers and two automation engineers and designed the platform to run across multiple regions.
 
----
+Onboarding a battery took six months. I led the investigation and designed the change that cut that to two weeks.
 
-### Hermes Password Manager
+I also designed our hosting migration strategy and helped teams agree on engineering standards for Claude Code and GitHub Copilot.
 
-**URL:** https://github.com/wezzcoetzee/hermes-password-manager  
-**Tagline:** Let Hermes log in with Apple Passwords  
-**Role:** Creator  
-**Technologies:** TypeScript  
-**Date:** 2026-10
+Eneco Virtual Power Plant · [My work at Eneco](https://cv.wezzcoetzee.com)
 
-Lets the Hermes agent log in to websites using the passwords saved in Apple Passwords.
+## 2024-09 · What’s Risk Management (archived)
 
----
+I built a calculator to show how much of a trade depends on position size. Change the amount you’re willing to risk and see how it affects the size of the trade.
 
-### Little Helper
+[What’s Risk Management](https://github.com/wezzcoetzee/whats-risk-management)
 
-**URL:** https://github.com/wezzcoetzee/little-helper  
-**Tagline:** Chrome quality of life extension  
-**Role:** Creator  
-**Technologies:** JavaScript, Chrome Extensions  
-**Date:** 2026-10
+## 2024-08 · Joining Eneco directly
 
-A Chrome extension that bundles a set of quality of life improvements for everyday browsing.
+After two years with Capgemini, I joined Eneco as a Senior Software Engineer and Tech Lead. I led the integration design for the new SCADA system, which monitors and controls equipment.
 
----
+I designed layers 3, 3.5 and 4 of the Purdue model for the plant and coached engineers as we replaced the previous control system.
 
-### Gardena Plugin
+## 2024-06 · Inside Eneco’s Virtual Power Plant
 
-**URL:** https://github.com/wezzcoetzee/gardena-plugin  
-**Tagline:** Homebridge plugin for Gardena irrigation  
-**Role:** Creator  
-**Technologies:** TypeScript, Homebridge  
-**Date:** 2026-10
+Sebastian Du Rand and I spoke at GOTO Amsterdam about the two and a half years we spent building Eneco’s Virtual Power Plant. We covered how to handle high volumes of data and keep the system running when parts fail.
 
-A Homebridge plugin that brings the Gardena home water irrigation system into Apple Home.
+[Watch the talk](https://www.youtube.com/watch?v=_8VDvfFzHAk) · [09:33 High volumes of data](https://www.youtube.com/watch?v=_8VDvfFzHAk&t=573s) · [14:30 Resiliency](https://www.youtube.com/watch?v=_8VDvfFzHAk&t=870s) · [21:05 Aggregation layer](https://www.youtube.com/watch?v=_8VDvfFzHAk&t=1265s)
 
----
+## 2024-04 · Uniswap V3 Arbitrage
 
-### Notchivity
+An experiment comparing prices across Uniswap V3 liquidity pools to identify arbitrage opportunities.
 
-**URL:** https://github.com/wezzcoetzee/notchivity  
-**Tagline:** Manage subscriptions and PRs from the notch  
-**Role:** Creator  
-**Technologies:** Swift, macOS  
-**Date:** 2026-09
+[Uniswap V3 Arbitrage](https://github.com/wezzcoetzee/uniswap-v3-arbitrage)
 
-A notch app for managing multiple subscriptions and pull requests in a configurable UI.
+## 2024-04 · Solidity Tips and Trick
 
----
+A set of practical Solidity notes, from pinning the compiler version to dealing with “Stack too deep” errors and calculating percentages.
 
-### Eufy Vacuum Plugin
+[Read on CoinsBench](https://coinsbench.com/solidity-tips-and-trick-5201d08ce49f)
 
-**URL:** https://github.com/wezzcoetzee/eufy-vacuum-plugin  
-**Tagline:** Homebridge plugin for the Eufy L60  
-**Role:** Creator  
-**Technologies:** TypeScript, Homebridge  
-**Date:** 2026-09
+## 2024-01 · A CV that prints cleanly
 
-A Homebridge plugin that exposes the Eufy L60 robot vacuum to Apple Home.
+One configuration file supplies the information for the web page and the printed version.
 
----
+Printable CV — The source for the reusable template.
 
-### Hearsay
+[Printable CV](https://github.com/wezzcoetzee/printable-cv) · [View my CV](https://cv.wezzcoetzee.com)
 
-**URL:** https://github.com/wezzcoetzee/hearsay  
-**Tagline:** Calls transcribed locally into Obsidian  
-**Role:** Creator  
-**Technologies:** Swift, WhisperKit, macOS  
-**Date:** 2026-07
+## 2024-01 · From grid demand to instructions
 
-A macOS menu bar app that detects Slack huddles, Teams calls and Google Meet, records both sides, transcribes locally with WhisperKit, and writes a Markdown note to your Obsidian vault. It also records in-person meetings from the laptop microphone.
+I moved into the technical lead role at Eneco through Capgemini. We combined live readings and schedules to calculate setpoints, the instructions that tell each energy asset how to respond.
 
----
+## 2024-01 · ERC20 Exploit with WETH
 
-### Hyperdash
+A closer look at a subtle assumption about WETH and why it matters when you integrate a token into a smart contract.
 
-**URL:** https://github.com/wezzcoetzee/hyperdash  
-**Tagline:** iOS app for Hyperliquid wallets  
-**Role:** Creator  
-**Technologies:** Swift, SwiftUI, iOS  
-**Date:** 2026-07
+WETH Permit Exploit — Companion code for the article.
 
-A native SwiftUI iOS app for monitoring and trading multiple Hyperliquid wallets: total value, perp positions, liquidation distance, funding, spot balances and open orders, with trading through an approved agent wallet.
+[WETH Permit Exploit](https://github.com/wezzcoetzee/weth-permit-exploit) · [Read on CoinsBench](https://coinsbench.com/erc20-exploit-with-weth-1c4ea02a52d8)
 
----
+## 2024-01 · The BETH Stack
 
-### Copy Trade Bot
+I put Bun, Elysia, Turso and htmx together and walked through building a web app with them.
 
-**URL:** https://github.com/wezzcoetzee/copy-trade-bot  
-**Tagline:** Mirror wallets on Hyperliquid  
-**Role:** Creator  
-**Technologies:** TypeScript, Hyperliquid  
-**Date:** 2026-07
+The BETH Stack — Companion code for the article.
 
-A bot that copy trades chosen wallets on the Hyperliquid DEX.
+[The BETH Stack](https://github.com/wezzcoetzee/beth-stack) · [Read on Medium](https://medium.com/@wezzcoetzee/the-beth-stack-c5887a606ed3)
 
----
+## 2022-03 · From Durban to the Netherlands
 
-### Smart DCA Bot
+I joined Capgemini as a Managing Consultant and started at Eneco as a Senior Software Engineer. I worked on bringing new energy assets onto the platform before joining the team responsible for real-time control.
 
-**URL:** https://github.com/wezzcoetzee/smart-dca-bot  
-**Tagline:** Signal-weighted DCA into Bitcoin  
-**Role:** Creator  
-**Technologies:** TypeScript  
-**Date:** 2026-07
+At Capgemini I helped improve interviews and led an initiative to recruit engineers from South Africa.
 
-Buys Bitcoin every day with a DCA strategy, sizing each buy from market signals instead of a fixed amount.
+## 2020-03 · Starting Web Next
 
----
+I founded Web Next in March 2020. I still run it today, and it’s where I’m preparing to launch my next SaaS product.
 
-### Moving Average Bot
+For RCL Foods in South Africa, I built four progressive web apps, including two loyalty platforms, a people management app and a rewards platform with an insurance integration.
 
-**URL:** https://github.com/wezzcoetzee/moving-average-bot  
-**Tagline:** Moving-average trading on Hyperliquid  
-**Role:** Creator  
-**Technologies:** TypeScript, Hyperliquid  
-**Date:** 2026-07
+Bobtail — Customers could upload purchases and claim insurance payouts.
 
-Trades crypto on Hyperliquid using the best-performing moving averages.
+Ultra Pet — Customers could submit proof of purchase to qualify for insurance benefits.
 
----
+Bobtail · Ultra Pet · [Web Next](https://www.linkedin.com/company/webdotnext/)
 
-### Tokengochi
+## 2019-10 · A faster casino lobby
 
-**URL:** https://github.com/wezzcoetzee/tokengochi  
-**Tagline:** macOS menu-bar pet for Claude usage  
-**Role:** Creator  
-**Technologies:** Swift, macOS  
-**Date:** 2026-06
+I became a technical lead at Derivco. To speed up the lobby, I put one API in front of several backend systems, cached responses and changed the Angular app to load features only when people opened them. I led the rollout of feature flags and coached developers and automation engineers.
 
-A playful menu bar pet that monitors your token usage and gamifies it.
+## 2018-09 · Building a mobile app with Ionic
 
----
+I spoke at the Derivco Hackathon about developing a mobile application with the Ionic Framework.
 
-### TradingView MCP Bridge
+[Talk listed on my CV](https://cv.wezzcoetzee.com)
 
-**URL:** https://github.com/wezzcoetzee/tradingview-mcp  
-**Tagline:** AI-assisted chart analysis  
-**Role:** Creator  
-**Technologies:** TypeScript, MCP, Claude Code  
-**Date:** 2026-05
+## 2017-11 · Playing games to test the maths
 
-Connects Claude Code to TradingView Desktop for AI-assisted chart analysis and personal workflow automation.
+As a developer at Derivco, I wrote software that simulated gameplay so we could check the mathematical models behind the games. The simulations helped us meet regulatory requirements.
 
----
+I also automated the creation of npm packages from Swagger documentation so teams could integrate with each other’s APIs.
 
-### Hyperliquid CLI
+## 2017 · Finding a meeting room for an office of 2,000
 
-**URL:** https://github.com/wezzcoetzee/hyperliquid-cli  
-**Tagline:** Terminal trading for perps  
-**Role:** Creator  
-**Technologies:** TypeScript, Hyperliquid  
-**Date:** 2026-05
+I built a mobile app to find, book and manage meeting rooms in our Durban office. It won Derivco’s Tesla Innovation Award.
 
-A CLI that lets your agent trade perps on Hyperliquid from the terminal.
+## 2016-11 · A virtual machine in half an hour
 
----
+Provisioning a virtual machine at Derivco used to take four to six hours. I built a platform that cut that wait to 30 minutes.
 
-### Hyperliquid Go SDK
+## 2015-10 · Joining Derivco
 
-**URL:** https://github.com/wezzcoetzee/hyperliquid-go  
-**Tagline:** Byte-identical port of the TS SDK  
-**Role:** Creator  
-**Technologies:** Go  
-**Date:** 2026-05
+I joined Derivco in Durban as a junior developer. I looked after the internal software people used to report incidents and track support tickets. I also upgraded legacy applications to .NET Framework 4.6.2.
 
-A Go SDK for Hyperliquid, ported from the canonical TypeScript SDK. Action signing produces byte-identical output to the TypeScript SDK, verified against captured fixtures. Info, Exchange and WebSocket clients are feature-complete.
+## 2014-02 · My first engineering job
 
----
+I started at CompRSA in Port Elizabeth, South Africa. I helped build software that tracked charitable donations, including the hours people volunteered. I also set up website monitoring for our clients with New Relic.
 
-### SnipSnapp
-
-**URL:** https://github.com/wezzcoetzee/snipsnapp  
-**Tagline:** Copy any page as Markdown  
-**Role:** Creator  
-**Technologies:** TypeScript, Chrome Extensions  
-**Date:** 2026-02
-
-A Chrome extension that copies page content as Markdown so agents can read and interpret it easily.
-
----
-
-### Claude Code Config
-
-**URL:** https://github.com/wezzcoetzee/claude-code-config  
-**Tagline:** Rules, hooks, agents, skills  
-**Role:** Creator  
-**Technologies:** Shell, Claude Code  
-**Date:** 2026-01
-
-A personal Claude Code configuration: rules, hooks, agents, skills and commands.
-
----
-
-### Blockchain Agent
-
-**URL:** https://github.com/wezzcoetzee/blockchain-agent  
-**Tagline:** OpenAI assistant that talks to the chain  
-**Role:** Creator  
-**Technologies:** TypeScript, OpenAI Assistants API  
-**Date:** 2025-01
-
-A basic blockchain AI agent that uses the OpenAI Assistants API (assistant, thread, run) to interact with the blockchain.
-
----
-
-### Uniswap V3 Arbitrage
-
-**URL:** https://github.com/wezzcoetzee/uniswap-v3-arbitrage  
-**Tagline:** Arbitrage between Uniswap pools  
-**Role:** Creator  
-**Technologies:** Solidity, Uniswap V3  
-**Date:** 2024-04
-
-An arbitrage strategy that exploits price differences between Uniswap V3 liquidity pools for the same pair.
-
----
-
-## Connect
-
-Contact and social profiles for Wesley Coetzee:
-
-- **LinkedIn:** https://www.linkedin.com/in/wesleycoetzee/ — Connect professionally and view work experience
-- **GitHub:** https://github.com/wezzcoetzee — Open-source contributions and personal projects
-- **Medium:** https://medium.com/@wezzcoetzee — Technical articles and thoughts on software development
-- **X / Twitter:** https://x.com/intent/follow?screen_name=wezzcoetzee — @wezzcoetzee
-- **CV:** https://cv.wezzcoetzee.com — Online CV, downloadable as PDF
-- **Stack Overflow:** https://stackoverflow.com/users/5658060/wesley-coetzee — Community contributions
+[Full CV](https://cv.wezzcoetzee.com)
