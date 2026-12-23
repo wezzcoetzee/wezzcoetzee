@@ -53,11 +53,10 @@ export function ThemeToggle() {
       aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
       className="group -m-2 p-2 text-muted-foreground hover:text-foreground transition-colors"
     >
-      {/* Remounting on theme change restarts the entry animation. */}
-      <span key={theme} className="icon-swap block">
+      <span key={theme} className="block">
         {theme === 'dark' ? (
           <svg
-            className="w-5 h-5 transition-transform duration-300 ease-out group-hover:rotate-90 group-active:scale-90"
+            className="w-5 h-5 motion-safe:transition-transform motion-safe:group-hover:rotate-90"
             viewBox="0 0 24 24"
             fill="none"
             stroke="currentColor"
@@ -69,7 +68,7 @@ export function ThemeToggle() {
           </svg>
         ) : (
           <svg
-            className="w-5 h-5 transition-transform duration-300 ease-out group-hover:-rotate-12 group-active:scale-90"
+            className="w-5 h-5 motion-safe:transition-transform motion-safe:group-hover:-rotate-12"
             viewBox="0 0 24 24"
             fill="currentColor"
           >

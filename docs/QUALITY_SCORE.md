@@ -24,14 +24,14 @@ bun run format:check  # Check only (CI)
 - TypeScript strict mode via Next.js defaults
 - No `any` types — use proper typing or `unknown`
 - No `@ts-ignore` or `@ts-expect-error` suppression
-- Explicit types for data structures (`WorkItem` in `src/data/work.ts`, `MediaItem` in `src/data/media.ts`)
+- Explicit types for data structures (`Entry` and `Project` in `src/data/journal.ts`)
 
 ## Performance Targets
 
 Static site on Cloudflare CDN — performance is inherently strong:
 
 - No JavaScript bundle for server components
-- Fonts loaded via `next/font` (self-hosted, no layout shift)
+- System fonts with no external font requests
 - Google Analytics lazy-loaded (`strategy="lazyOnload"`)
 - Console statements stripped in production builds
 - Images unoptimized (static export constraint) — use appropriately sized source images

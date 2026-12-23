@@ -1,10 +1,8 @@
-import { SiteHeader } from '@/components/SiteHeader';
-import { WorkList } from '@/components/WorkList';
-import { MediaList } from '@/components/MediaList';
-import { SocialLinks } from '@/components/SocialLinks';
-import { WORK } from '@/data';
-import { HEADLINE, SITE_DESCRIPTION } from '@/data/intro';
-
+import { Journal } from '@/components/Journal';
+import { ThemeToggle } from '@/components/ThemeToggle';
+import { JOURNAL } from '@/data';
+import { repository } from '@/data/journal';
+import { CV, HEADLINE, SITE_DESCRIPTION } from '@/data/intro';
 const SITE_URL = 'https://wezzcoetzee.com';
 
 export default function Home() {
@@ -44,10 +42,10 @@ export default function Home() {
       '@type': 'Occupation',
       name: 'Software Engineer',
       occupationalCategory: '15-1252.00',
-      workExample: WORK.map((item) => ({
+      workExample: JOURNAL.flatMap((entry) => entry.projects ?? []).map((item) => ({
         '@type': 'CreativeWork',
-        name: item.title,
-        url: item.url,
+        name: item.name,
+        url: item.repo ? repository(item.repo) : undefined,
       })),
     },
   };
@@ -58,36 +56,24 @@ export default function Home() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personData) }}
       />
-
-      <div className="mx-auto w-full max-w-3xl px-6 py-10 md:py-14">
-        <div className="fade-in">
-          <SiteHeader />
-        </div>
-
+      <div className="sheet" id="top">
+        <header>
+          <div className="masthead">
+            <span>Tech lead at IDEXX · Auckland, NZ</span>
+            <a href={CV}>CV ↗</a>
+          </div>
+          <h1>Wesley Coetzee</h1>
+          <p>{HEADLINE}</p>
+        </header>
         <main id="main-content">
-          <div className="fade-in mt-10 [animation-delay:80ms] md:mt-14">
-            <h1>{HEADLINE}</h1>
-            <p className="mt-4 text-lg text-muted-foreground">
-              I’m a tech lead at Idexx with a background in distributed systems and blockchain
-              infrastructure.
-            </p>
-            <p className="mt-3 text-lg text-muted-foreground">
-              I have a habit of turning minor inconveniences into side projects.
-            </p>
-          </div>
-
-          <div className="divider fade-in my-10 [animation-delay:160ms] md:my-12" />
-
-          <div className="fade-in grid grid-cols-1 items-start gap-x-10 gap-y-12 [animation-delay:160ms] md:grid-cols-2">
-            <WorkList />
-            <MediaList />
-          </div>
+          <Journal />
         </main>
-
-        <div className="divider fade-in my-10 [animation-delay:240ms] md:my-12" />
-
-        <footer className="fade-in [animation-delay:240ms]">
-          <SocialLinks />
+        <footer>
+          <a href="https://github.com/wezzcoetzee">GitHub ↗</a>
+          <a href="https://medium.com/@wezzcoetzee">Medium ↗</a>
+          <a href="https://www.linkedin.com/in/wesleycoetzee/">LinkedIn ↗</a>
+          <a href="#top">Top ↑</a>
+          <ThemeToggle />
         </footer>
       </div>
     </>

@@ -1,3 +1,4 @@
-export const HEADLINE = 'I build software with AI agents';
+export const HEADLINE = 'I like finding simple solutions to complex problems.';
 export const SITE_DESCRIPTION =
-  'I build software with AI agents. I’m a tech lead at Idexx in Auckland with a background in distributed systems and blockchain infrastructure.';
+  'Wesley Coetzee, tech lead at IDEXX in Auckland, New Zealand. Projects, work, talks and writing about software engineering, AI agents and distributed systems.';
+export const CV = 'https://cv.wezzcoetzee.com';

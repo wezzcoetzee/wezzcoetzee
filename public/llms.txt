@@ -1,60 +1,52 @@
 # Wesley Coetzee
 
-> I build software with AI agents. I’m a tech lead at Idexx with a background in distributed systems and blockchain infrastructure. I have a habit of turning minor inconveniences into side projects.
+> Wesley Coetzee, tech lead at IDEXX in Auckland, New Zealand. Projects, work, talks and writing about software engineering, AI agents and distributed systems.
 
-Based in Auckland, New Zealand, Wesley has spent 10+ years building scalable software systems and leading engineering teams across fintech, energy, and veterinary diagnostics.
+[Journal](https://wezzcoetzee.com/) · [CV](https://cv.wezzcoetzee.com) · [GitHub](https://github.com/wezzcoetzee) · [LinkedIn](https://www.linkedin.com/in/wesleycoetzee/)
 
-Wesley Coetzee is a hands-on engineering leader with expertise in full-stack development, distributed systems, and cloud infrastructure. He has held roles ranging from junior developer to Tech Lead and Principal Software Engineer, working across companies such as Derivco, Eneco, and Idexx. He won the Tesla Innovation Award in 2017 and spoke at GoTo Amsterdam 2024.
-
-## About
-
-- [Home](https://wezzcoetzee.com/): Introduction, work, writing, and contact links
-- [CV](https://cv.wezzcoetzee.com): Online CV, downloadable as PDF
-
-## Projects
-
-- [Pinch](https://github.com/wezzcoetzee/pinch): Capture, mark up and pin screenshots
-- [Stats](https://github.com/wezzcoetzee/stats): Tiny CPU and memory monitor for the menu bar
-- [Hoarder](https://github.com/wezzcoetzee/hoarder): Reclaim the disk space agents leave behind
-- [Metronome](https://github.com/wezzcoetzee/metronome): Keyboard-friendly metronome for macOS
-- [Jarvis](https://github.com/wezzcoetzee/jarvis): macOS Dock with a Claude Code capture box
-- [PrivacyPods](https://github.com/wezzcoetzee/privacypods): Blur your screen when you look away
-- [NZ Transport Planner](https://github.com/wezzcoetzee/transport-planner-nz): Know when to leave for the bus
-- [Hermes Password Manager](https://github.com/wezzcoetzee/hermes-password-manager): Let Hermes log in with Apple Passwords
-- [Little Helper](https://github.com/wezzcoetzee/little-helper): Chrome quality of life extension
-- [Gardena Plugin](https://github.com/wezzcoetzee/gardena-plugin): Homebridge plugin for Gardena irrigation
-- [Notchivity](https://github.com/wezzcoetzee/notchivity): Manage subscriptions and PRs from the notch
-- [Eufy Vacuum Plugin](https://github.com/wezzcoetzee/eufy-vacuum-plugin): Homebridge plugin for the Eufy L60
-- [Hearsay](https://github.com/wezzcoetzee/hearsay): Calls transcribed locally into Obsidian
-- [Hyperdash](https://github.com/wezzcoetzee/hyperdash): iOS app for Hyperliquid wallets
-- [Copy Trade Bot](https://github.com/wezzcoetzee/copy-trade-bot): Mirror wallets on Hyperliquid
-- [Smart DCA Bot](https://github.com/wezzcoetzee/smart-dca-bot): Signal-weighted DCA into Bitcoin
-- [Moving Average Bot](https://github.com/wezzcoetzee/moving-average-bot): Moving-average trading on Hyperliquid
-- [Tokengochi](https://github.com/wezzcoetzee/tokengochi): macOS menu-bar pet for Claude usage
-- [TradingView MCP Bridge](https://github.com/wezzcoetzee/tradingview-mcp): AI-assisted chart analysis
-- [Hyperliquid CLI](https://github.com/wezzcoetzee/hyperliquid-cli): Terminal trading for perps
-- [Hyperliquid Go SDK](https://github.com/wezzcoetzee/hyperliquid-go): Byte-identical port of the TS SDK
-- [SnipSnapp](https://github.com/wezzcoetzee/snipsnapp): Copy any page as Markdown
-- [Claude Code Config](https://github.com/wezzcoetzee/claude-code-config): Rules, hooks, agents, skills
-- [Blockchain Agent](https://github.com/wezzcoetzee/blockchain-agent): OpenAI assistant that talks to the chain
-- [Uniswap V3 Arbitrage](https://github.com/wezzcoetzee/uniswap-v3-arbitrage): Arbitrage between Uniswap pools
-- [GRVT TypeScript SDK](https://github.com/wezzcoetzee/grvt): Deno-first, NPM-compatible TypeScript SDK for the GRVT Exchange with CCXT-style client and WebSocket support
-- [Trading Lab](https://tradinglab.vip): Data-driven trading signals and backtesting for crypto momentum strategies
-- [Solana DCA Bot](https://github.com/wezzcoetzee/solana-dca-bot): Automated dollar-cost averaging bot on the Solana blockchain
-- [Email Verification Service](https://github.com/wezzcoetzee/email-verification): High-performance email validation service in Go with syntax, domain, and SMTP checks
-- [Solidity Tips and Tricks](https://coinsbench.com/solidity-tips-and-trick-5201d08ce49f): Article on practical Solidity development tips
-- [WETH Permit Exploit](https://coinsbench.com/erc20-exploit-with-weth-1c4ea02a52d8): Security research demonstrating ERC20 permit vulnerability in DeFi
-- [BETH Stack](https://medium.com/@wezzcoetzee/the-beth-stack-c5887a606ed3): Hypermedia-driven web framework using Bun, Elysia, Turso, and HTMX
-- [Printable CV](https://cv.wezzcoetzee.com): Open-source web-based CV that renders cleanly for print
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/wesleycoetzee/): Professional profile and work history
-- [GitHub](https://github.com/wezzcoetzee): Open-source projects and contributions
-- [Medium](https://medium.com/@wezzcoetzee): Technical articles and writing
-- [X / Twitter](https://x.com/intent/follow?screen_name=wezzcoetzee): @wezzcoetzee
-- [Stack Overflow](https://stackoverflow.com/users/5658060/wesley-coetzee): Community contributions
-
-## Optional
-
-- [llms-full.txt](https://wezzcoetzee.com/llms-full.txt): Full site content in a single LLM-readable document
+- 2026-12 · Pinch · [Pinch](https://github.com/wezzcoetzee/pinch) · [v0.1.0](https://github.com/wezzcoetzee/pinch/releases/tag/v0.1.0)
+- 2026-12 · Stats · [Stats](https://github.com/wezzcoetzee/stats) · [v0.1.0](https://github.com/wezzcoetzee/stats/releases/tag/v0.1.0)
+- 2026-11 · Pomodoro · [Pomodoro](https://github.com/wezzcoetzee/pomodoro) · [v0.1.0](https://github.com/wezzcoetzee/pomodoro/releases/tag/v0.1.0)
+- 2026-11 · Hearsay · [Hearsay](https://github.com/wezzcoetzee/hearsay) · [v0.1.0](https://github.com/wezzcoetzee/hearsay/releases/tag/v0.1.0)
+- 2026-11 · Openings · [Openings](https://github.com/wezzcoetzee/gambit)
+- 2026-11 · Hoarder · [Hoarder](https://github.com/wezzcoetzee/hoarder) · [v0.1.0](https://github.com/wezzcoetzee/hoarder/releases/tag/v0.1.0)
+- 2026-11 · Metronome · [Metronome](https://github.com/wezzcoetzee/metronome) · [v0.1.0](https://github.com/wezzcoetzee/metronome/releases/tag/v0.1.0)
+- 2026-11 · Notchivity · [Notchivity](https://github.com/wezzcoetzee/notchivity) · [v0.1.0](https://github.com/wezzcoetzee/notchivity/releases/tag/v0.1.0)
+- 2026-11 · Jarvis · [Jarvis](https://github.com/wezzcoetzee/jarvis) · [v0.1.0](https://github.com/wezzcoetzee/jarvis/releases/tag/v0.1.0)
+- 2026-11 · Tokengochi · [Tokengochi](https://github.com/wezzcoetzee/tokengochi) · [v0.1.1](https://github.com/wezzcoetzee/tokengochi/releases/tag/v0.1.1)
+- 2026-11 · PrivacyPods · [PrivacyPods](https://github.com/wezzcoetzee/privacypods) · [v0.1.0](https://github.com/wezzcoetzee/privacypods/releases/tag/v0.1.0)
+- 2026-11 · NZ Transport Planner · [NZ Transport Planner](https://github.com/wezzcoetzee/transport-planner-nz) · [v0.1.1](https://github.com/wezzcoetzee/transport-planner-nz/releases/tag/v0.1.1)
+- 2026-10 · AgentVault · [AgentVault](https://github.com/wezzcoetzee/hermes-password-manager)
+- 2026-10 · Wezzkit · [Wezzkit](https://github.com/wezzcoetzee/wezzkit) · [SnipSnapp](https://github.com/wezzcoetzee/snipsnapp)
+- 2026-10 · Gardena Plugin · [Gardena Plugin](https://github.com/wezzcoetzee/gardena-plugin)
+- 2026-09 · Eufy Vacuum Plugin · [Eufy Vacuum Plugin](https://github.com/wezzcoetzee/eufy-vacuum-plugin)
+- 2026-07 · Four ways to automate a trade · [Copy Trade Bot](https://github.com/wezzcoetzee/copy-trade-bot) · [Smart DCA Bot](https://github.com/wezzcoetzee/smart-dca-bot) · [Moving Average Bot](https://github.com/wezzcoetzee/moving-average-bot) · [Solana DCA Bot](https://github.com/wezzcoetzee/solana-dca-bot)
+- 2026-07 · Hyperdash · [Hyperdash](https://github.com/wezzcoetzee/hyperdash)
+- 2026-05 · TradingView MCP Bridge · [TradingView MCP Bridge](https://github.com/wezzcoetzee/tradingview-mcp)
+- 2026-05 · Hyperliquid Go SDK · [Hyperliquid Go SDK](https://github.com/wezzcoetzee/hyperliquid-go)
+- 2026-05 · Hyperliquid CLI · [Hyperliquid CLI](https://github.com/wezzcoetzee/hyperliquid-cli)
+- 2026-04 · Leading Vello’s marketing platform · Vello (IDEXX)
+- 2026-01 · GRVT TypeScript SDK · [GRVT TypeScript SDK](https://github.com/wezzcoetzee/grvt) · [0.1.0-alpha.1](https://github.com/wezzcoetzee/grvt/releases/tag/0.1.0-alpha.1)
+- 2026-01 · Claude Code Config · [Claude Code Config](https://github.com/wezzcoetzee/claude-code-config)
+- 2026-01 · Trading Lab (archived) · [Trading Lab](https://github.com/wezzcoetzee/tradinglab)
+- 2025-12 · Email Verification · [Email Verification](https://github.com/wezzcoetzee/email-verification)
+- 2025-12 · Joining IDEXX in Auckland
+- 2025-06 · Eneco’s Virtual Power Plant · Eneco Virtual Power Plant · [My work at Eneco](https://cv.wezzcoetzee.com)
+- 2024-09 · What’s Risk Management (archived) · [What’s Risk Management](https://github.com/wezzcoetzee/whats-risk-management)
+- 2024-08 · Joining Eneco directly
+- 2024-06 · Inside Eneco’s Virtual Power Plant · [Watch the talk](https://www.youtube.com/watch?v=_8VDvfFzHAk) · [09:33 High volumes of data](https://www.youtube.com/watch?v=_8VDvfFzHAk&t=573s) · [14:30 Resiliency](https://www.youtube.com/watch?v=_8VDvfFzHAk&t=870s) · [21:05 Aggregation layer](https://www.youtube.com/watch?v=_8VDvfFzHAk&t=1265s)
+- 2024-04 · Uniswap V3 Arbitrage · [Uniswap V3 Arbitrage](https://github.com/wezzcoetzee/uniswap-v3-arbitrage)
+- 2024-04 · Solidity Tips and Trick · [Read on CoinsBench](https://coinsbench.com/solidity-tips-and-trick-5201d08ce49f)
+- 2024-01 · A CV that prints cleanly · [Printable CV](https://github.com/wezzcoetzee/printable-cv) · [View my CV](https://cv.wezzcoetzee.com)
+- 2024-01 · From grid demand to instructions
+- 2024-01 · ERC20 Exploit with WETH · [WETH Permit Exploit](https://github.com/wezzcoetzee/weth-permit-exploit) · [Read on CoinsBench](https://coinsbench.com/erc20-exploit-with-weth-1c4ea02a52d8)
+- 2024-01 · The BETH Stack · [The BETH Stack](https://github.com/wezzcoetzee/beth-stack) · [Read on Medium](https://medium.com/@wezzcoetzee/the-beth-stack-c5887a606ed3)
+- 2022-03 · From Durban to the Netherlands
+- 2020-03 · Starting Web Next · Bobtail · Ultra Pet · [Web Next](https://www.linkedin.com/company/webdotnext/)
+- 2019-10 · A faster casino lobby
+- 2018-09 · Building a mobile app with Ionic · [Talk listed on my CV](https://cv.wezzcoetzee.com)
+- 2017-11 · Playing games to test the maths
+- 2017 · Finding a meeting room for an office of 2,000
+- 2016-11 · A virtual machine in half an hour
+- 2015-10 · Joining Derivco
+- 2014-02 · My first engineering job · [Full CV](https://cv.wezzcoetzee.com)

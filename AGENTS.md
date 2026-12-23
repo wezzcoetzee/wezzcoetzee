@@ -8,9 +8,9 @@ Single-page static portfolio for Wesley Coetzee. No database, no auth, no API ro
 
 ## Common Tasks
 
-- **Projects**: `WORK` in `src/data/work.ts`
-- **Articles and talks**: `MEDIA` in `src/data/media.ts`
-- **Social links**: `SocialLinks.tsx`, plus `sameAs` in the Person schema (`src/app/page.tsx`)
+- **Projects**: `PROJECTS` in `src/data/projects.ts`, plus related projects in work and writing entries
+- **Articles and talks**: `src/data/writing.ts` and `src/data/talks.ts`
+- **Social links**: footer and `sameAs` in the Person schema (`src/app/page.tsx`)
 - **SEO metadata**: `src/app/layout.tsx`
 - **Security headers / redirects**: `public/_headers`, `public/_redirects`
 - Keep `public/llms.txt` and `public/llms-full.txt` in step with content changes.
