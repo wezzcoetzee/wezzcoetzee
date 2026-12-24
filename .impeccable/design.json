@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-23T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "title": "Design System: Wesley Coetzee",
   "extensions": {
     "colorMeta": {
@@ -14,7 +14,11 @@
       "foreground-light": { "role": "neutral", "displayName": "Ink" },
       "muted-foreground-light": { "role": "neutral", "displayName": "Slate" },
       "border-light": { "role": "neutral", "displayName": "Silver rule" },
-      "accent-light": { "role": "primary", "displayName": "Journal blue" }
+      "accent-light": { "role": "primary", "displayName": "Journal blue" },
+      "pet": { "role": "secondary", "displayName": "Tokengochi orange" },
+      "pet-ink": { "role": "neutral", "displayName": "Button ink" },
+      "bubble": { "role": "neutral", "displayName": "Midnight bubble" },
+      "bubble-light": { "role": "neutral", "displayName": "Paper bubble" }
     },
     "typographyMeta": {
       "display": { "displayName": "Display", "purpose": "Wesley’s name in the masthead." },
@@ -31,6 +35,16 @@
         "name": "theme-icon",
         "value": "150ms transform",
         "purpose": "Rotate on hover only when motion is allowed."
+      },
+      {
+        "name": "entrance",
+        "value": "480–950ms",
+        "purpose": "Draw the rule, lift each word and settle the photo once."
+      },
+      {
+        "name": "tokengochi",
+        "value": "520–650ms",
+        "purpose": "Hop roughly every half-screen, pausing to rock between jumps. Keep the pet on the photo with reduced motion."
       }
     ],
     "breakpoints": [{ "name": "compact", "value": "560px" }]
@@ -41,7 +55,7 @@
       "kind": "custom",
       "refersTo": "masthead",
       "description": "Ruled metadata, name, italic lead and personal introduction.",
-      "html": "<header><div class=\"masthead\">Tech lead at IDEXX · Auckland, NZ</div><h1>Wesley Coetzee</h1><p class=\"lead\">I’ve built software that steers power plants and a tiny pet that feeds on my Claude usage.</p></header>",
+      "html": "<header><div class=\"masthead\">Tech lead at IDEXX · Auckland, NZ</div><h1><span>Wesley</span> <span>Coetzee</span></h1><p class=\"lead\">I’ve built software that steers power plants and a tiny pet that feeds on my Claude usage.</p></header>",
       "css": "header h1 { font: 700 11.6cqw/.97 var(--font-sans); letter-spacing: -.08em; } header .lead { font: italic clamp(1.2rem,4.05cqw,2rem)/1.22 var(--font-serif); }"
     },
     {
@@ -67,6 +81,14 @@
       "description": "Native disclosure with month, title and optional project summary.",
       "html": "<details><summary><time datetime=\"2026-12\">Dec</time><span>Pinch<span class=\"description\">Pin screenshots, text and colours above any Mac window.</span></span></summary><div class=\"note\">Pin screenshots above your windows.</div></details>",
       "css": "summary { display:grid; grid-template-columns:8cqw 1fr auto; padding:2.4cqw 0; } summary::after { content:'+'; } details[open] > summary::after { content:'−'; }"
+    },
+    {
+      "name": "Tokengochi",
+      "kind": "custom",
+      "refersTo": "tokengochi",
+      "description": "Three activations open a themed speech bubble with the project link.",
+      "html": "<dialog class=\"pet-bubble\"><form method=\"dialog\"><h2>Hey, you found me!</h2><p>I’m Tokengochi, a little pet that lives on Claude usage.</p><div><a href=\"https://github.com/wezzcoetzee/tokengochi\">View on GitHub ↗</a><button>Maybe later</button></div></form></dialog>",
+      "css": ".pet-bubble { background:var(--color-bubble); color:var(--color-foreground); } .pet-bubble a { background:var(--color-pet); color:var(--color-pet-ink); }"
     }
   ],
   "narrative": {
@@ -84,6 +106,6 @@
       "Show dates and preserve focus outlines.",
       "Use the blue photo treatment in both themes."
     ],
-    "donts": ["Avoid animated decoration and card grids."]
+    "donts": ["Avoid continuous animation and card grids."]
   }
 }

@@ -4,6 +4,8 @@
 
 I’ve built software that steers power plants and a tiny pet that feeds on my Claude usage. Most of my side projects start with something I wish my Mac could do. Occasionally I get distracted by chess.
 
+The orange pet on this page is [Tokengochi](https://github.com/wezzcoetzee/tokengochi). Tap it three times to see the project link.
+
 Currently I lead four engineers building tools for veterinary clinics. Lately I’ve been working on how to tell what a coding agent actually tested.
 
 [Journal](https://wezzcoetzee.com/) · [CV](https://cv.wezzcoetzee.com) · [GitHub](https://github.com/wezzcoetzee) · [LinkedIn](https://www.linkedin.com/in/wesleycoetzee/)
