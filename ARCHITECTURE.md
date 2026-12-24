@@ -34,8 +34,6 @@ src/
 │   ├── Office.tsx          # Meeting room illustration
 │   ├── Onboarding.tsx      # Battery onboarding chart
 │   ├── Screenshot.tsx      # Client image dialog
-│   ├── Tokengochi.tsx      # Pet and project dialog
-│   ├── followJournal.ts    # Scroll positions and pet animation
 │   └── ThemeToggle.tsx     # Client theme switch
 └── data/                   # Typed lists combined in index.ts
 public/
@@ -65,5 +63,5 @@ PRs run lint, `format:check` and build (`.github/workflows/pr-checks.yml`).
 | Static export           | No dynamic content; CDN-served HTML is fast and free of runtime failures |
 | `_redirects`/`_headers` | `next.config` redirects and headers are ignored under `output: export`   |
 | Dark-first theme        | `data-theme='light'` override, set before paint by an inline script      |
-| Server components first | Theme, screenshot and Tokengochi controls use browser APIs               |
+| Server components first | Only `ThemeToggle` and `Screenshot` need client state                    |
 | Unoptimized images      | Static export has no image optimization server                           |

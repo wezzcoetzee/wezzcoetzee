@@ -1,7 +1,6 @@
 import Image from 'next/image';
 import { GOTO } from '@/data/talks';
 import { Journal } from '@/components/Journal';
-import { Tokengochi } from '@/components/Tokengochi';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { JOURNAL } from '@/data';
 import { repository } from '@/data/journal';
@@ -70,7 +69,6 @@ export default function Home() {
           </h1>
           <p className="lead">{LEAD}</p>
           <p>{INTRO}</p>
-          <Tokengochi />
           <figure>
             <div className="cover">
               <Image {...GOTO.image} alt={GOTO.image.alt} loading="eager" fetchPriority="high" />
