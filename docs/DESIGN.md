@@ -8,6 +8,10 @@ colors:
   border: '#42495e'
   accent: '#9ab5ff'
   photo: '#192655'
+  pet: '#ef9063'
+  pet-ink: '#101421'
+  bubble: '#1d2335'
+  bubble-light: '#fffdf8'
   background-light: '#faf7f0'
   foreground-light: '#161a27'
   muted-foreground-light: '#505871'
@@ -38,7 +42,7 @@ typography:
     fontWeight: 400
 spacing:
   measure: '960px'
-  gutter: '7cqw'
+  gutter: 'max(8cqw, 36px)'
   row: '2.4cqw'
   page-top: '6cqw'
 components:
@@ -47,6 +51,9 @@ components:
     textColor: '{colors.foreground}'
   cover:
     backgroundColor: '{colors.photo}'
+  tokengochi:
+    backgroundColor: '{colors.bubble}'
+    textColor: '{colors.foreground}'
   feature:
     typography: '{typography.title}'
   note:
@@ -59,6 +66,8 @@ components:
 Keep the role, location and CV above the rule. Follow Wesley’s name with an italic lead and a short personal introduction.
 
 The wide blue conference photograph sits above the current work note. Use a monospaced caption with a link to the talk below the recent projects. Mark current work with an accent rule. Show a short summary under each recent project title and keep the full journal in a native disclosure below the talk.
+
+Tokengochi starts on the photo. Leave the margins clear for the orange pet and reserve space above the footer rule. Three activations reveal its project link in a speech bubble that follows the page theme.
 
 Use one filter row inside the archive. Mark the active category with an underline and colour.
 
