@@ -65,3 +65,27 @@ Use one filter row inside the archive. Mark the active category with an underlin
 Use ink on warm paper in light mode and warm white on midnight blue in dark mode. Apply the same deep blue to the photo in both themes. Use semantic tokens from `src/app/globals.css` for interface colours.
 
 A year starts with an italic numeral and a horizontal rule. Each note has a monospaced month, a sans-serif title and an expansion indicator. Keep screenshots and related project links inside the note. Preserve keyboard focus indicators, readable contrast and native control behaviour.
+
+Avoid shadows, card grids and continuous animation.
+
+## Motion
+
+Page entrances run once on load. All of this motion needs `prefers-reduced-motion: no-preference`.
+
+| Element               | Timing                                                            | Effect                  |
+| --------------------- | ----------------------------------------------------------------- | ----------------------- |
+| Masthead rule         | 480ms ease-out                                                    | Draws from the left     |
+| Each word of the name | 540ms `cubic-bezier(0.2, 0.75, 0.25, 1)`, second word 100ms later | Rises 35% and fades in  |
+| Conference photo      | 950ms ease-out                                                    | Settles from 1.09 scale |
+| Theme icon            | 150ms transform                                                   | Rotates on hover        |
+
+## Breakpoint
+
+One container query at `560px` (the `.sheet` container) switches to the compact layout. Everything else scales with `cqw` units.
+
+## Components
+
+- **Masthead:** a ruled, uppercase metadata line, then the name at `11.6cqw` bold and the italic serif `.lead`.
+- **Conference photo:** `.cover` crops to a 2.85 ratio over `--color-photo`. The image is greyscale with `mix-blend-mode: luminosity`, and its caption links to the talk.
+- **Featured talk:** `.feature` holds a `5.8cqw` serif headline and a `.watch` link, below the recent projects.
+- **Journal note:** a native `<details>` whose summary is a grid of month, title and a `+` / `−` indicator, with an optional `.description` under the title.
