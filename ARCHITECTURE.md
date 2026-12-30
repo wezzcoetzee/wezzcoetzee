@@ -56,6 +56,7 @@ The whole journal is in the HTML. Filtering and expanding entries need no JavaSc
 - `title` must be unique across all lists: it is the React key for an entry.
 - "Recent projects" shows the four newest `Projects` entries that have a `summary`. An entry without one appears only in the full journal.
 - The "Projects" filter matches any entry with a `projects` array, whatever its category. The other filters match `category`.
+- Each filter except "All" has its own selector in `src/app/globals.css`. A new category needs one there too, or choosing it hides nothing.
 - The talk featured above the journal is `GOTO` in `src/data/talks.ts`, but its description is written out in `src/components/Journal.tsx`.
 - `llms.txt` and `llms-full.txt` are not generated from `src/data/`; edit them with the content or they drift.
 - The "Tech lead at IDEXX" and Auckland line is repeated in `src/app/page.tsx` and `src/app/opengraph-image.tsx`.
@@ -64,6 +65,7 @@ The whole journal is in the HTML. Filtering and expanding entries need no JavaSc
 
 - The inline script in `src/app/layout.tsx` and `getSnapshot` in `src/components/ThemeToggle.tsx` implement the same rule: the stored `theme` wins, otherwise the system preference. Change both together, or the toggle disagrees with what was painted.
 - The social image cannot resolve CSS variables, so `opengraph-image.tsx` holds its own copies of the colours.
+- The background colours are also copied into the `theme-color` tags in `src/app/layout.tsx`, and the dark one into `public/manifest.webmanifest`. Change them with the tokens in `src/app/globals.css`.
 
 ## Key decisions
 
