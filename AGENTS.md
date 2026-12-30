@@ -4,7 +4,7 @@ Agent guidance for working in this portfolio repository.
 
 ## Project Context
 
-Single-page static portfolio for Wesley Coetzee. No database, no auth, no API routes. See [ARCHITECTURE.md](./ARCHITECTURE.md).
+Single-page static portfolio for Wesley Coetzee. No database, no auth, no API routes.
 
 ## Commands
 
@@ -18,12 +18,7 @@ bun run format:check  # Check formatting
 
 ## Documentation
 
-- [ARCHITECTURE.md](./ARCHITECTURE.md) — Tech stack, directory structure, deployment pipeline
-- [docs/DESIGN.md](./docs/DESIGN.md) — Design tokens, typography, color system, animations
-- [docs/FRONTEND.md](./docs/FRONTEND.md) — Component architecture, routing, SEO patterns
 - [docs/PRODUCT.md](./docs/PRODUCT.md) — Audience, purpose, brand and design principles
-- [docs/QUALITY_SCORE.md](./docs/QUALITY_SCORE.md) — Lint, formatting, type safety, accessibility
-- [docs/design-docs/](./docs/design-docs/) — Architectural decisions and core beliefs
 
 ## Common Tasks
 
@@ -38,9 +33,7 @@ Run `bun run build` after changes to verify the static export.
 
 ## Styling
 
-Tokens live in `src/app/globals.css` (see [docs/DESIGN.md](./docs/DESIGN.md)). Use semantic tokens, never raw colours. Dark is default; light is `html[data-theme='light']`.
-
-When tokens or components change, update `docs/DESIGN.md` too, including its motion, breakpoint and component notes.
+Tokens live in `src/app/globals.css`. Use semantic tokens, never raw colours. Dark is default; light is `html[data-theme='light']`.
 
 ## Deployment
 
