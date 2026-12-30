@@ -18,6 +18,7 @@ bun run format:check  # Check formatting
 
 ## Documentation
 
+- [ARCHITECTURE.md](./ARCHITECTURE.md) — How the site is built and deployed, constraints and key decisions
 - [docs/PRODUCT.md](./docs/PRODUCT.md) — Audience, purpose, brand and design principles
 
 ## Common Tasks
