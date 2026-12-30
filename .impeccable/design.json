@@ -45,8 +45,8 @@
       "name": "Masthead",
       "kind": "custom",
       "refersTo": "masthead",
-      "description": "Ruled metadata, name, italic lead and personal introduction.",
-      "html": "<header><div class=\"masthead\">Tech lead at IDEXX · Auckland, NZ</div><h1><span>Wesley</span> <span>Coetzee</span></h1><p class=\"lead\">I’ve built software that steers power plants and a tiny pet that feeds on my Claude usage.</p></header>",
+      "description": "Ruled metadata, name, italic IDEXX lead and Eneco introduction.",
+      "html": "<header><div class=\"masthead\">Tech lead at IDEXX · Auckland, NZ</div><h1><span>Wesley</span> <span>Coetzee</span></h1><p class=\"lead\">I lead an engineering team at IDEXX. We build software that helps vet clinics care for more animals and makes it easier for pet parents to find the information they need.</p></header>",
       "css": "header h1 { font: 700 11.6cqw/.97 var(--font-sans); letter-spacing: -.08em; } header .lead { font: italic clamp(1.2rem,4.05cqw,2rem)/1.22 var(--font-serif); }"
     },
     {

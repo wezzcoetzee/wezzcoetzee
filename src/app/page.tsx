@@ -4,7 +4,7 @@ import { Journal } from '@/components/Journal';
 import { ThemeToggle } from '@/components/ThemeToggle';
 import { JOURNAL } from '@/data';
 import { repository } from '@/data/journal';
-import { CV, LEAD, INTRO, CURRENTLY, SITE_DESCRIPTION } from '@/data/intro';
+import { CV, LEAD, INTRO, ON_MY_MIND, SITE_DESCRIPTION } from '@/data/intro';
 const SITE_URL = 'https://wezzcoetzee.com';
 
 export default function Home() {
@@ -79,8 +79,8 @@ export default function Home() {
             </figcaption>
           </figure>
           <div className="currently">
-            <p className="eyebrow">Currently</p>
-            <p>{CURRENTLY}</p>
+            <p className="eyebrow">On my mind</p>
+            <p>{ON_MY_MIND}</p>
           </div>
         </header>
         <main id="main-content">

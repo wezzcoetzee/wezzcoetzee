@@ -56,9 +56,9 @@ components:
 
 # The Journal
 
-Keep the role, location and CV above the rule. Follow Wesley’s name with an italic lead and a short personal introduction.
+Keep the role, location and CV above the rule. Follow Wesley’s name with an italic lead about IDEXX and a short introduction to his work at Eneco.
 
-The wide blue conference photograph sits above the current work note. Use a monospaced caption with a link to the talk below the recent projects. Mark current work with an accent rule. Show a short summary under each recent project title and keep the full journal in a native disclosure below the talk.
+The wide blue conference photograph sits above the “On my mind” note. Use a monospaced caption with a link to the talk below the recent projects. Mark the note with an accent rule. Show a short summary under each recent project title and keep the full journal in a native disclosure below the talk.
 
 Use one filter row inside the archive. Mark the active category with an underline and colour.
 
